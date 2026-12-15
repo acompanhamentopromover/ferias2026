@@ -1,0 +1,465 @@
+{
+  "turma": "9º Ano para o 1º EM",
+  "turma_id": "9-1em",
+  "semanas": [
+    {
+      "semana": "Semana 1",
+      "atividades": [
+        {
+          "id": "9-1em_14-12",
+          "turma": "9º Ano para o 1º EM",
+          "semana": "Semana 1",
+          "data": "14/12",
+          "disciplina": "Português",
+          "titulo": "Leitura Estratégica: Enunciados Longos, Inferência e Propósito",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Em provas estilo ENEM, leia primeiro o comando da questão (a pergunta logo antes das alternativas) e só depois leia o texto — assim seu cérebro filtra o que importa já na primeira leitura.",
+            "topicos": [
+              {
+                "titulo": "Comando Final e Eliminação de Distratores",
+                "regra": "Identifique o verbo central do comando (\"infere-se\", \"tem como finalidade\", \"critica\", \"destaca\"). Desconfie de alternativas que exageram o texto com palavras absolutas (\"nunca\", \"apenas\", \"elimina totalmente\") ou que fogem do recorte perguntado.",
+                "exemplo": "Se o texto diz que uma medida \"reduz alagamentos\", uma alternativa que afirma que ela \"acaba definitivamente com todas as enchentes\" é um distrator por extrapolação."
+              },
+              {
+                "titulo": "Relação de Causa, Consequência e Contraste",
+                "regra": "Textos informativos e argumentativos costumam apresentar um problema urbano ou social, sua causa principal e uma solução comparada ao modelo anterior.",
+                "exemplo": "\"Solo impermeabilizado (causa) → enxurradas rápidas (consequência) → jardins de chuva (solução complementar).\""
+              },
+              {
+                "titulo": "Propósito Comunicativo do Texto",
+                "regra": "Pergunte \"para que esse texto foi escrito?\": informar sobre uma solução prática, convencer o leitor de uma tese, instruir passo a passo ou narrar um episódio?",
+                "exemplo": "Um texto que explica o funcionamento e os benefícios de uma intervenção urbana sem dar ordens ao leitor tem caráter informativo-expositivo."
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "Jardins de chuva: quando o solo ajuda a drenar a cidade",
+            "paragrafos": [
+              "Em muitos bairros urbanos, o avanço do asfalto e do concreto transformou ruas inteiras em superfícies impermeáveis. Quando chove forte, a água não consegue penetrar no solo e escorre rapidamente para os bueiros, que muitas vezes não suportam o volume acumulado e provocam alagamentos em poucos minutos.",
+              "Para aliviar essa sobrecarga, diversas cidades têm implantado os chamados jardins de chuva: canteiros levemente rebaixados, instalados junto às calçadas, com camadas de pedras, areia, terra fértil e plantas adaptadas à umidade. Em vez de substituir galerias subterrâneas, essas estruturas funcionam como esponjas complementares que retêm parte da enxurrada, filtram impurezas e permitem que a água volte gradualmente ao lençol freático."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "De acordo com o texto, qual é a principal função dos jardins de chuva implantados junto às calçadas?",
+              "alternativas": {
+                "A": "Substituir completamente todas as galerias subterrâneas e bueiros da cidade.",
+                "B": "Impedir que a água da chuva chegue ao lençol freático dos bairros urbanos.",
+                "C": "Reter parte da água da enxurrada, filtrá-la e aliviar a sobrecarga do sistema de drenagem.",
+                "D": "Aumentar a velocidade com que a água escorre sobre o asfalto até os bueiros.",
+                "E": "Reduzir a quantidade de áreas verdes nos bairros sujeitos a enchentes."
+              },
+              "correta": "C",
+              "explicacao": "O segundo parágrafo afirma explicitamente que os jardins de chuva funcionam como esponjas complementares para aliviar a sobrecarga dos bueiros, retendo parte da enxurrada, filtrando impurezas e devolvendo a água gradualmente ao lençol freático."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Segundo o primeiro parágrafo, os alagamentos rápidos em bairros urbanos ocorrem principalmente porque:",
+              "alternativas": {
+                "A": "as plantas das calçadas bloqueiam a passagem da água para o subsolo.",
+                "B": "o excesso de asfalto e concreto impede a infiltração da água e sobrecarrega os bueiros.",
+                "C": "os bueiros modernos são construídos apenas para áreas rurais sem pavimentação.",
+                "D": "as chuvas urbanas sempre duram vários dias consecutivos sem interrupção.",
+                "E": "o lençol freático transborda toda vez que surgem canteiros rebaixados."
+              },
+              "correta": "B",
+              "explicacao": "O texto estabelece a relação de causa e consequência: a impermeabilização do solo pelo asfalto e concreto impede a infiltração, fazendo a água escorrer rápido demais e sobrecarregar os bueiros."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Ao descrever os jardins de chuva como \"esponjas complementares\", o autor utiliza essa expressão para destacar que essas estruturas:",
+              "alternativas": {
+                "A": "são feitas de material sintético descartável instalado dentro dos bueiros.",
+                "B": "têm custo elevado e só podem ser usadas quando não chove na região.",
+                "C": "absorvem a água de forma lenta e atuam em conjunto com a drenagem tradicional, sem eliminá-la.",
+                "D": "servem apenas para enfeitar as calçadas, sem efeito real sobre o volume de enxurrada.",
+                "E": "bloqueiam totalmente a passagem de pedestres nas ruas asfaltadas."
+              },
+              "correta": "C",
+              "explicacao": "A metáfora \"esponjas\" remete à capacidade de absorver e reter água, enquanto \"complementares\" reforça o trecho anterior (\"Em vez de substituir galerias subterrâneas\"), indicando ação conjunta com o sistema convencional."
+            },
+            {
+              "numero": 4,
+              "nivel": "Desafiador",
+              "enunciado": "Considerando a estrutura e a linguagem empregadas, o propósito comunicativo predominante do texto é:",
+              "alternativas": {
+                "A": "narrar uma história fictícia sobre um bairro que aboliu o uso de asfalto.",
+                "B": "convencer o leitor a comprar um kit comercial de jardinagem doméstica.",
+                "C": "instruir tecnicamente engenheiros por meio de um manual de cálculos hidráulicos.",
+                "D": "criticar os moradores que plantam árvores em calçadas estreitas.",
+                "E": "explicar um problema de drenagem urbana e apresentar uma solução sustentável baseada na infiltração do solo."
+              },
+              "correta": "E",
+              "explicacao": "O texto tem caráter informativo-expositivo: apresenta o problema da impermeabilização urbana no 1º parágrafo e explica, no 2º, como os jardins de chuva atuam como solução complementar sustentável."
+            }
+          ]
+        },
+        {
+          "id": "9-1em_15-12",
+          "turma": "9º Ano para o 1º EM",
+          "semana": "Semana 1",
+          "data": "15/12",
+          "disciplina": "Matemática",
+          "titulo": "Razão, Divisão Proporcional e Regra de Três (Estilo ENEM)",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Leia sempre o comando final primeiro! Metade dos erros em questões longas de razão e proporção acontece por inverter a ordem pedida ou responder $x$ quando a pergunta pedia a diferença.",
+            "topicos": [
+              {
+                "titulo": "Razão e Divisão Proporcional",
+                "regra": "A razão entre $A$ e $B$ é $\\frac{A}{B}$ (exatamente na ordem pedida). Na divisão diretamente proporcional a $a, b, c$, use a constante $k$: $ak + bk + ck = \\text{Total}$ (simplifique a proporção antes para facilitar a conta!).",
+                "exemplo": "Dividir R$ 600,00 proporcionalmente a $2$ e $3$: $2k + 3k = 600 \\Rightarrow 5k = 600 \\Rightarrow k = 120$. Partes: R$ 240,00 e R$ 360,00."
+              },
+              {
+                "titulo": "Regra de Três Simples (Direta vs. Inversa)",
+                "regra": "Analise se as grandezas variam no mesmo sentido (direta $\\uparrow\\uparrow$: multiplica em cruz) ou em sentidos opostos (inversa $\\uparrow\\downarrow$: multiplica em linha reta). Atenção a obras com mudança de equipe no meio: trabalhe apenas com os dias RESTANTES!",
+                "exemplo": "$6$ pedreiros erguem um muro em $10$ dias; $15$ pedreiros farão em $15 \\cdot x = 6 \\cdot 10 \\Rightarrow x = 4$ dias."
+              },
+              {
+                "titulo": "Regra de Três Composta",
+                "regra": "Isole a razão da incógnita de um lado e compare cada outra grandeza separadamente com ela: se for direta, mantém a fração; se for inversa, inverte a fração e multiplica tudo.",
+                "exemplo": "Mais máquinas $\\rightarrow$ menos dias (inversa); mais peças $\\rightarrow$ mais dias (direta)."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Em um cursinho preparatório, $72$ estudantes participaram de um simulado diagnóstico para o Ensino Médio. Desse total, $27$ estudantes optaram pelo turno da manhã e o restante escolheu o turno da tarde. Qual é a razão entre o número de estudantes do turno da tarde e o total de estudantes que participaram do simulado?",
+              "alternativas": {
+                "A": "$\\frac{3}{8}$.",
+                "B": "$\\frac{2}{5}$.",
+                "C": "$\\frac{3}{5}$.",
+                "D": "$\\frac{5}{8}$.",
+                "E": "$\\frac{5}{3}$."
+              },
+              "correta": "D",
+              "explicacao": "Os estudantes do turno da tarde são $72 - 27 = 45$. A razão entre turno da tarde e o total é $\\frac{45}{72}$. Simplificando numerador e denominador por $9$, obtemos $\\frac{5}{8}$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Três amigas — Beatriz, Clara e Diana — abriram uma papelaria online investindo, respectivamente, R$ 15.000,00, R$ 25.000,00 e R$ 40.000,00. Ao final do primeiro semestre, a loja obteve um lucro líquido de R$ 32.000,00, que será dividido de forma diretamente proporcional ao capital investido por cada uma. Quanto Clara receberá a mais do que Beatriz?",
+              "alternativas": {
+                "A": "R$ 2.000,00.",
+                "B": "R$ 4.000,00.",
+                "C": "R$ 6.000,00.",
+                "D": "R$ 10.000,00.",
+                "E": "R$ 16.000,00."
+              },
+              "correta": "B",
+              "explicacao": "Simplificando os aportes por $5.000$, a proporção é $3 : 5 : 8$ (soma $= 16$ partes). Cada parte vale $k = \\frac{32.000}{16} = 2.000$. Beatriz recebe $3 \\times 2.000 =$ R$ 6.000,00 e Clara recebe $5 \\times 2.000 =$ R$ 10.000,00. Diferença: $10.000 - 6.000 =$ R$ 4.000,00."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Uma equipe de $9$ técnicos foi contratada para modernizar a rede elétrica de uma escola em $16$ dias, trabalhando no mesmo ritmo. Após $4$ dias de trabalho executados conforme o cronograma, $3$ técnicos foram remanejados para outra unidade e os demais mantiveram a mesma produtividade diária. Em quantos dias, contados a partir da saída desses técnicos, o restante do serviço foi concluído?",
+              "alternativas": {
+                "A": "$8$ dias.",
+                "B": "$12$ dias.",
+                "C": "$18$ dias.",
+                "D": "$22$ dias.",
+                "E": "$24$ dias."
+              },
+              "correta": "C",
+              "explicacao": "Após $4$ dias, restam $16 - 4 = 12$ dias de serviço previstos para $9$ técnicos. Com a saída de $3$ técnicos, ficam $9 - 3 = 6$ técnicos. Como técnicos e dias são inversamente proporcionais: $6 \\cdot x = 9 \\cdot 12 \\Rightarrow 6x = 108 \\Rightarrow x = 18$ dias."
+            },
+            {
+              "numero": 4,
+              "nivel": "Desafiador",
+              "enunciado": "Em uma oficina de confecção de uniformes escolares, $4$ costureiras trabalhando $5$ horas por dia produzem $300$ camisas em $6$ dias. Para entregar uma nova encomenda de $450$ camisas com o mesmo padrão, a oficina contratou mais $2$ costureiras com o mesmo ritmo e ampliou a jornada para $6$ horas por dia. Em quantos dias essa nova encomenda será concluída?",
+              "alternativas": {
+                "A": "$4$ dias.",
+                "B": "$5$ dias.",
+                "C": "$6$ dias.",
+                "D": "$7,5$ dias.",
+                "E": "$9$ dias."
+              },
+              "correta": "B",
+              "explicacao": "Agora são $4 + 2 = 6$ costureiras trabalhando $6$ h/dia para produzir $450$ camisas. Comparando com dias: costureiras (inversa: $\\frac{4}{6}$), horas/dia (inversa: $\\frac{5}{6}$) e camisas (direta: $\\frac{450}{300} = \\frac{3}{2}$). Logo: $x = 6 \\times \\frac{4}{6} \\times \\frac{5}{6} \\times \\frac{3}{2} = 4 \\times \\frac{15}{12} = 5$ dias."
+            }
+          ]
+        },
+        {
+          "id": "9-1em_16-12",
+          "turma": "9º Ano para o 1º EM",
+          "semana": "Semana 1",
+          "data": "16/12",
+          "disciplina": "Ciências da Natureza",
+          "titulo": "Grandezas, Conversão de Unidades e Velocidade Média",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Nunca faça conta misturando unidades diferentes (como $\\text{km}$ com minutos, ou $\\text{m}^3$ com litros) — converta primeiro e só depois aplique a fórmula!",
+            "topicos": [
+              {
+                "titulo": "Conversões Campeãs do Ensino Médio",
+                "regra": "Comprimento: $1\\text{ km} = 1.000\\text{ m} = 100.000\\text{ cm}$. Volume: $1\\text{ m}^3 = 1.000\\text{ L}$ e $1\\text{ L} = 1.000\\text{ mL}$. Tempo: $1\\text{ h} = 60\\text{ min} = 3.600\\text{ s}$ (cuidado: $30\\text{ min} = 0,5\\text{ h}$, nunca $0,3\\text{ h}$!).",
+                "exemplo": "$4\\text{h}30\\text{min} = 4,5\\text{ h}$ | $2,4\\text{ m}^3 = 2.400\\text{ L}$."
+              },
+              {
+                "titulo": "Conversão de Velocidade ($\\text{km/h} \\leftrightarrow \\text{m/s}$)",
+                "regra": "De $\\text{km/h}$ para $\\text{m/s}$, divida por $3,6$. De $\\text{m/s}$ para $\\text{km/h}$, multiplique por $3,6$.",
+                "exemplo": "$72\\text{ km/h} \\div 3,6 = 20\\text{ m/s}$ | $15\\text{ m/s} \\times 3,6 = 54\\text{ km/h}$."
+              },
+              {
+                "titulo": "Velocidade Média ($v_m = \\frac{\\Delta S}{\\Delta t}$)",
+                "regra": "A velocidade média é sempre a distância TOTAL dividida pelo tempo TOTAL (incluindo paradas!). Quando um percurso tem dois trechos com velocidades diferentes, calcule o tempo de cada trecho — não faça média aritmética das velocidades!",
+                "exemplo": "$180\\text{ km}$ em $3\\text{ h} \\Rightarrow v_m = \\frac{180}{3} = 60\\text{ km/h}$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Em um trecho de rodovia estadual, um radar eletrônico fiscaliza o limite máximo de velocidade de $90\\text{ km/h}$ para automóveis. Para calcular a distância percorrida por um carro em um único segundo nessa velocidade, um engenheiro de tráfego converte esse valor para metros por segundo ($\\text{m/s}$). Qual é o valor obtido?",
+              "alternativas": {
+                "A": "$15\\text{ m/s}$.",
+                "B": "$20\\text{ m/s}$.",
+                "C": "$25\\text{ m/s}$.",
+                "D": "$32,4\\text{ m/s}$.",
+                "E": "$324\\text{ m/s}$."
+              },
+              "correta": "C",
+              "explicacao": "Para converter de $\\text{km/h}$ para $\\text{m/s}$, dividimos por $3,6$: $90 \\div 3,6 = 900 \\div 36 = 25\\text{ m/s}$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Um reservatório retangular de uma escola tem capacidade interna de $2,4\\text{ m}^3$ e está completamente cheio de água potável. Deseja-se distribuir toda essa água em garrafões de $20\\text{ litros}$ cada um para um evento esportivo. Quantos garrafões completos serão enchidos? (Dado: $1\\text{ m}^3 = 1.000\\text{ L}$.)",
+              "alternativas": {
+                "A": "$12$ garrafões.",
+                "B": "$24$ garrafões.",
+                "C": "$48$ garrafões.",
+                "D": "$120$ garrafões.",
+                "E": "$1.200$ garrafões."
+              },
+              "correta": "D",
+              "explicacao": "Convertendo o volume para litros: $2,4\\text{ m}^3 \\times 1.000 = 2.400\\text{ L}$. Dividindo pela capacidade de cada garrafão: $2.400 \\div 20 = 120$ garrafões."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Um ônibus intermunicipal percorre uma distância total de $360\\text{ km}$ entre duas cidades. Ele parte às $7\\text{h}00$, realiza uma parada de $30\\text{ minutos}$ em um posto rodoviário durante o trajeto e chega ao destino final às $11\\text{h}30$. Considerando o tempo total de viagem (incluindo a parada), qual foi a velocidade média do ônibus?",
+              "alternativas": {
+                "A": "$72\\text{ km/h}$.",
+                "B": "$80\\text{ km/h}$.",
+                "C": "$85\\text{ km/h}$.",
+                "D": "$90\\text{ km/h}$.",
+                "E": "$100\\text{ km/h}$."
+              },
+              "correta": "B",
+              "explicacao": "Das $7\\text{h}00$ às $11\\text{h}30$, o tempo total de viagem (já incluindo a parada) foi de $4\\text{h}30\\text{min} = 4,5\\text{ h}$. Assim, $v_m = \\frac{360}{4,5} = \\frac{3.600}{45} = 80\\text{ km/h}$."
+            },
+            {
+              "numero": 4,
+              "nivel": "Desafiador",
+              "enunciado": "Durante um treino de ciclismo, uma atleta percorre um primeiro trecho de $30\\text{ km}$ mantendo velocidade média de $20\\text{ km/h}$ e, imediatamente depois, percorre um segundo trecho de $30\\text{ km}$ a uma velocidade média de $30\\text{ km/h}$. Qual foi a velocidade média da atleta considerando todo o percurso de $60\\text{ km}$?",
+              "alternativas": {
+                "A": "$24\\text{ km/h}$.",
+                "B": "$25\\text{ km/h}$.",
+                "C": "$26\\text{ km/h}$.",
+                "D": "$28\\text{ km/h}$.",
+                "E": "$50\\text{ km/h}$."
+              },
+              "correta": "A",
+              "explicacao": "Calculamos o tempo de cada trecho: $t_1 = \\frac{30}{20} = 1,5\\text{ h}$ e $t_2 = \\frac{30}{30} = 1,0\\text{ h}$. Tempo total: $1,5 + 1,0 = 2,5\\text{ h}$. Distância total: $60\\text{ km}$. Logo, $v_m = \\frac{60}{2,5} = 24\\text{ km/h}$ (não é a média aritmética $25\\text{ km/h}$!)."
+            }
+          ]
+        },
+        {
+          "id": "9-1em_17-12",
+          "turma": "9º Ano para o 1º EM",
+          "semana": "Semana 1",
+          "data": "17/12",
+          "disciplina": "Matemática",
+          "titulo": "Escalas Cartográficas: Linear, de Área e de Volume",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Na escala, desenho e real precisam estar na MESMA unidade! E lembre da regra de ouro das dimensões: comprimento usa $E$, área usa $E^2$ e volume usa $E^3$.",
+            "topicos": [
+              {
+                "titulo": "Escala Linear ($E = \\frac{d}{D}$)",
+                "regra": "$E = \\frac{\\text{medida no desenho (d)}}{\\text{medida real (D)}}$. Para transformar centímetros em quilômetros rapidamente, corte $5$ zeros ($1\\text{ km} = 100.000\\text{ cm}$).",
+                "exemplo": "Mapa $1 : 250.000$ com $4\\text{ cm} \\Rightarrow D = 4 \\times 250.000 = 1.000.000\\text{ cm} = 10\\text{ km}$."
+              },
+              {
+                "titulo": "Escala de Área ($E^2 = \\frac{A_{\\text{desenho}}}{A_{\\text{real}}}$)",
+                "regra": "Quando o problema envolve área (planta baixa ou mapa), você pode converter cada lado separadamente para metros antes de multiplicar, OU elevar a escala linear ao quadrado ($E^2$).",
+                "exemplo": "Na escala $1 : 100$, um lado de $6\\text{ cm}$ vale $6\\text{ m}$ reais e um de $8\\text{ cm}$ vale $8\\text{ m}$ reais $\\Rightarrow \\text{Área} = 6 \\times 8 = 48\\text{ m}^2$."
+              },
+              {
+                "titulo": "Escala de Volume ($E^3 = \\frac{V_{\\text{maquete}}}{V_{\\text{real}}}$)",
+                "regra": "Para maquetes e tanques 3D, a razão entre os volumes é o CUBO da escala linear ($E^3$). Converta sempre os volumes para a unidade pedida (como $\\text{mL}$, lembrando que $1\\text{ L} = 1.000\\text{ mL}$).",
+                "exemplo": "Escala $1 : 20 \\Rightarrow E^3 = \\left(\\frac{1}{20}\\right)^3 = \\frac{1}{8.000}$ (o volume real é $8.000$ vezes maior que o da maquete)."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Para planejar a pavimentação de uma estrada vicinal, uma equipe de engenharia utilizou um mapa confeccionado na escala $1 : 200.000$. Nesse mapa, o trecho que será asfaltado mede exatamente $9\\text{ cm}$. Qual é o comprimento real, em quilômetros, desse trecho de estrada?",
+              "alternativas": {
+                "A": "$1,8\\text{ km}$.",
+                "B": "$9\\text{ km}$.",
+                "C": "$18\\text{ km}$.",
+                "D": "$180\\text{ km}$.",
+                "E": "$1.800\\text{ km}$."
+              },
+              "correta": "C",
+              "explicacao": "Multiplicando a medida no mapa pelo fator da escala: $D = 9 \\times 200.000 = 1.800.000\\text{ cm}$. Dividindo por $100.000$ (cortando $5$ zeros), obtemos $18\\text{ km}$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "A distância em linha reta entre duas estações meteorológicas é de $150\\text{ km}$. Em um mapa impresso em uma apostila didática, essas duas estações aparecem separadas por exatamente $5\\text{ cm}$. Qual é a escala numérica adotada nesse mapa?",
+              "alternativas": {
+                "A": "$1 : 30.000$.",
+                "B": "$1 : 300.000$.",
+                "C": "$1 : 750.000$.",
+                "D": "$1 : 3.000.000$.",
+                "E": "$1 : 30.000.000$."
+              },
+              "correta": "D",
+              "explicacao": "Convertendo a distância real para centímetros: $150\\text{ km} = 15.000.000\\text{ cm}$. Aplicando $E = \\frac{d}{D} = \\frac{5}{15.000.000} = \\frac{1}{3.000.000}$, ou seja, escala $1 : 3.000.000$."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Uma arquiteta elaborou a planta baixa de uma quadra poliesportiva na escala $1 : 250$. Na planta, o retângulo que representa a quadra mede $8\\text{ cm}$ de largura por $12\\text{ cm}$ de comprimento. Qual é a área real, em metros quadrados, dessa quadra?",
+              "alternativas": {
+                "A": "$24\\text{ m}^2$.",
+                "B": "$600\\text{ m}^2$.",
+                "C": "$960\\text{ m}^2$.",
+                "D": "$2.400\\text{ m}^2$.",
+                "E": "$6.000\\text{ m}^2$."
+              },
+              "correta": "B",
+              "explicacao": "Convertendo cada dimensão para o tamanho real: largura $= 8 \\times 250 = 2.000\\text{ cm} = 20\\text{ m}$; comprimento $= 12 \\times 250 = 3.000\\text{ cm} = 30\\text{ m}$. Logo, a área real é $20 \\times 30 = 600\\text{ m}^2$."
+            },
+            {
+              "numero": 4,
+              "nivel": "Desafiador",
+              "enunciado": "Uma cisterna construída para armazenar água da chuva tem capacidade real de $54.000\\text{ litros}$. Para apresentar o projeto em uma mostra científica, estudantes construíram uma maquete fiel dessa cisterna na escala $1 : 30$. Qual é a capacidade interna, em mililitros ($\\text{mL}$), da maquete construída? (Dado: $1\\text{ L} = 1.000\\text{ mL}$.)",
+              "alternativas": {
+                "A": "$200\\text{ mL}$.",
+                "B": "$1.800\\text{ mL}$.",
+                "C": "$2.000\\text{ mL}$.",
+                "D": "$60.000\\text{ mL}$.",
+                "E": "$1.800.000\\text{ mL}$."
+              },
+              "correta": "C",
+              "explicacao": "Convertendo o volume real para mililitros: $54.000\\text{ L} = 54.000.000\\text{ mL}$. Como se trata de volume, usamos $E^3 = \\left(\\frac{1}{30}\\right)^3 = \\frac{1}{27.000}$. Assim, $V_{\\text{maquete}} = \\frac{54.000.000}{27.000} = 2.000\\text{ mL}$."
+            }
+          ]
+        },
+        {
+          "id": "9-1em_18-12",
+          "turma": "9º Ano para o 1º EM",
+          "semana": "Semana 1",
+          "data": "18/12",
+          "disciplina": "Português",
+          "titulo": "Período Composto, Coesão Argumentativa e Pontuação",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Na redação e na interpretação do Ensino Médio, saber o valor exato dos conectivos (\"contudo\", \"portanto\", \"para que\", \"tão... que\") e pontuar orações deslocadas é o que separa um texto solto de um texto coeso.",
+            "topicos": [
+              {
+                "titulo": "Conectivos Adversativos vs. Conclusivos",
+                "regra": "Adversativos (\"mas\", \"porém\", \"contudo\", \"entretanto\", \"todavia\") marcam contraste ou quebra de expectativa. Conclusivos (\"portanto\", \"logo\", \"assim\", \"por conseguinte\") fecham uma ideia com base no que foi provado antes.",
+                "exemplo": "\"O hábito parece inofensivo; entretanto, prejudica o sono\" (oposição) vs. \"Portanto, vale desligar o aparelho antes de dormir\" (conclusão)."
+              },
+              {
+                "titulo": "Consequência e Finalidade nas Orações Subordinadas",
+                "regra": "Orações consecutivas (\"tão... que\", \"tanto... que\") indicam o efeito de uma intensidade anterior. Orações finais (\"para que\", \"a fim de que\") indicam objetivo ou intenção.",
+                "exemplo": "\"A luz é tão intensa que atrasa o sono\" (consequência) | \"Desligue as telas para que o cérebro relaxe\" (finalidade)."
+              },
+              {
+                "titulo": "Vírgula na Oração Subordinada Deslocada",
+                "regra": "Quando uma oração subordinada adverbial (de tempo, condição, causa ou concessão) aparece ANTES da oração principal, o uso da vírgula após ela é obrigatório para manter a clareza da frase.",
+                "exemplo": "\"Quando o jovem usa o celular na cama, o cérebro reduz a produção de melatonina.\""
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "Telas acesas, sono interrompido",
+            "paragrafos": [
+              "Checar mensagens no celular minutos antes de dormir tornou-se um hábito comum entre adolescentes. A prática parece inofensiva; entretanto, estudos recentes indicam que a luz azul emitida pelas telas é tão estimulante que atrasa a liberação de melatonina, hormônio responsável por sinalizar ao organismo a hora do descanso.",
+              "Quando o jovem mantém o aparelho aceso na cama, o cérebro permanece em estado de alerta e o sono profundo demora mais para começar. Portanto, adotar uma pausa digital pelo menos quarenta minutos antes de deitar é uma medida simples para que a memória e a concentração sejam preservadas no dia seguinte."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "No início do segundo parágrafo, qual é a relação de sentido estabelecida pelo conectivo \"Portanto\" na frase final do texto?",
+              "alternativas": {
+                "A": "Oposição entre descanso e concentração.",
+                "B": "Causa biológica da emissão de luz azul.",
+                "C": "Conclusão lógica decorrente dos problemas apresentados anteriormente.",
+                "D": "Condição necessária para o uso contínuo de mensagens à noite.",
+                "E": "Comparação entre adolescentes e adultos."
+              },
+              "correta": "C",
+              "explicacao": "\"Portanto\" é uma conjunção coordenativa conclusiva: introduz uma recomendação prática (a pausa digital) como conclusão dos prejuízos ao sono explicados antes."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Na frase \"a luz azul emitida pelas telas é tão estimulante que atrasa a liberação de melatonina\", a estrutura \"tão... que\" estabelece entre as orações uma relação de:",
+              "alternativas": {
+                "A": "consequência (efeito da intensidade do estímulo luminoso).",
+                "B": "finalidade (objetivo intencional das telas).",
+                "C": "concessão (obstáculo superado pelo organismo).",
+                "D": "alternância entre dois hormônios diferentes.",
+                "E": "tempo simultâneo entre duas ações independentes."
+              },
+              "correta": "A",
+              "explicacao": "A correlação \"tão... que\" introduz uma oração subordinada adverbial consecutiva, indicando o efeito (atrasar a melatonina) causado pelo grau de estímulo da luz azul."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "No trecho \"A prática parece inofensiva; entretanto, estudos recentes indicam...\", qual conectivo substitui \"entretanto\" preservando exatamente o mesmo sentido adversativo e a correção gramatical?",
+              "alternativas": {
+                "A": "Por isso.",
+                "B": "Contudo.",
+                "C": "Porque.",
+                "D": "Conforme.",
+                "E": "Logo."
+              },
+              "correta": "B",
+              "explicacao": "\"Entretanto\" e \"contudo\" são conjunções coordenativas adversativas equivalentes (indicam contraste/oposição). \"Por isso\" e \"Logo\" são conclusivas; \"Porque\" é causal/explicativa; \"Conforme\" é conformativa."
+            },
+            {
+              "numero": 4,
+              "nivel": "Desafiador",
+              "enunciado": "Analise a pontuação e a articulação das duas últimas frases do texto:\nI. Em \"Quando o jovem mantém o aparelho aceso na cama, o cérebro permanece em estado de alerta\", a vírgula é obrigatória porque separa uma oração subordinada adverbial temporal anteposta à oração principal.\nII. Em \"para que a memória e a concentração sejam preservadas no dia seguinte\", a locução \"para que\" introduz uma ideia de finalidade.\nIII. Em \"melatonina, hormônio responsável por sinalizar ao organismo a hora do descanso\", a vírgula isola um termo explicativo (aposto) sobre o que é a melatonina.\n\nEstão corretas as afirmações:",
+              "alternativas": {
+                "A": "Apenas I.",
+                "B": "Apenas II.",
+                "C": "Apenas I e II.",
+                "D": "Apenas II e III.",
+                "E": "I, II e III."
+              },
+              "correta": "E",
+              "explicacao": "Todas as três análises estão corretas: I identifica corretamente a vírgula da oração adverbial temporal anteposta; II reconhece o valor final de \"para que\"; e III identifica o aposto explicativo que define o termo \"melatonina\"."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

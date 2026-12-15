@@ -1,0 +1,38 @@
+{
+  "whatsapp": "5585992621003",
+  "total_semanas": 6,
+  "turmas": [
+    {
+      "id": "6-7",
+      "prefixo": "6-7_",
+      "nome": "6º para o 7º Ano",
+      "selo": ["6º", "7º"],
+      "arquivo": "data/turma-6-7.json",
+      "semanas_liberadas": [1]
+    },
+    {
+      "id": "7-8",
+      "prefixo": "7-8_",
+      "nome": "7º para o 8º Ano",
+      "selo": ["7º", "8º"],
+      "arquivo": "data/turma-7-8.json",
+      "semanas_liberadas": [1]
+    },
+    {
+      "id": "8-9",
+      "prefixo": "8-9_",
+      "nome": "8º para o 9º Ano",
+      "selo": ["8º", "9º"],
+      "arquivo": "data/turma-8-9.json",
+      "semanas_liberadas": [1]
+    },
+    {
+      "id": "9-1em",
+      "prefixo": "9-1em_",
+      "nome": "9º Ano para o 1º EM",
+      "selo": ["9º", "EM"],
+      "arquivo": "data/turma-9-1em.json",
+      "semanas_liberadas": [1]
+    }
+  ]
+}

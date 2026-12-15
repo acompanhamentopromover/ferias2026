@@ -1,0 +1,480 @@
+{
+  "turma": "8º para o 9º Ano",
+  "turma_id": "8-9",
+  "semanas": [
+    {
+      "semana": "Semana 1",
+      "atividades": [
+        {
+          "id": "8-9_14-12",
+          "turma": "8º para o 9º Ano",
+          "semana": "Semana 1",
+          "data": "14/12",
+          "disciplina": "Matemática",
+          "titulo": "Expressões Algébricas: Valor Numérico, Redução e Distributiva",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Sempre coloque números negativos entre parênteses ao substituir uma letra (se $x = -3$, então $x^2 = (-3)^2 = +9$, nunca $-9$), e só some ou subtraia termos com parte literal idêntica!",
+            "topicos": [
+              {
+                "titulo": "Valor Numérico de Expressões Algébricas",
+                "regra": "Troque cada variável pelo número informado usando parênteses nos negativos e respeite a ordem das operações: potências primeiro, depois multiplicações/divisões e por fim somas/subtrações.",
+                "exemplo": "Para $E = 2x^2 - 3x$ com $x = -2$: $E = 2(-2)^2 - 3(-2) = 2(4) + 6 = 8 + 6 = 14$."
+              },
+              {
+                "titulo": "Redução de Termos Semelhantes",
+                "regra": "Só podemos juntar termos que tenham exatamente as mesmas letras com os mesmos expoentes.",
+                "exemplo": "$5x^2 + 3x^2 - 2x = 8x^2 - 2x$ (não misture $x^2$ com $x$)."
+              },
+              {
+                "titulo": "Propriedade Distributiva (\"Chuveirinho\") e Polinômios",
+                "regra": "Multiplique o termo externo por cada termo interno, aplicando o jogo de sinais nos coeficientes e somando os expoentes das letras iguais.",
+                "exemplo": "$4(2x - 3) - 2(x - 5) = 8x - 12 - 2x + 10 = 6x - 2$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Qual é o valor numérico da expressão algébrica $2x^2 - 5x + 3$ quando $x = -3$?",
+              "alternativas": { "A": "$-30$.", "B": "$0$.", "C": "$6$.", "D": "$36$." },
+              "correta": "D",
+              "explicacao": "Substituindo $x = -3$ entre parênteses: $2(-3)^2 - 5(-3) + 3 = 2(9) + 15 + 3 = 18 + 15 + 3 = 36$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Simplifique a expressão algébrica $6(2x - 3) - 4(x - 5)$ aplicando a propriedade distributiva e reduzindo os termos semelhantes:",
+              "alternativas": { "A": "$8x - 38$.", "B": "$8x - 8$.", "C": "$8x + 2$.", "D": "$16x + 2$." },
+              "correta": "C",
+              "explicacao": "Aplicando a distributiva (atento ao sinal em $-4 \\cdot (-5) = +20$): $12x - 18 - 4x + 20 = (12x - 4x) + (-18 + 20) = 8x + 2$."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Determine o valor numérico da fração algébrica $\\frac{m^2 - n^2}{m + n}$ sabendo que $m = 6$ e $n = -2$.",
+              "alternativas": { "A": "$4$.", "B": "$8$.", "C": "$10$.", "D": "$16$." },
+              "correta": "B",
+              "explicacao": "Calculando numerador e denominador: $m^2 - n^2 = 6^2 - (-2)^2 = 36 - 4 = 32$, e $m + n = 6 + (-2) = 4$. Logo, $\\frac{32}{4} = 8$."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Um terreno retangular tem comprimento medindo $(4x + 5)$ metros e largura medindo $(2x - 1)$ metros. Qual expressão algébrica representa o perímetro total desse terreno e qual é o seu valor em metros quando $x = 3$?",
+              "alternativas": {
+                "A": "$12x + 8$ e $44$ m.",
+                "B": "$6x + 4$ e $22$ m.",
+                "C": "$12x + 12$ e $48$ m.",
+                "D": "$12x + 4$ e $40$ m."
+              },
+              "correta": "A",
+              "explicacao": "O perímetro é a soma dos quatro lados: $2(4x + 5) + 2(2x - 1) = 8x + 10 + 4x - 2 = 12x + 8$. Para $x = 3$: $12(3) + 8 = 36 + 8 = 44$ m."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Efetue as multiplicações e simplifique a expressão algébrica: $2x(3x^2 - 4x + 1) - 3x^2(2x - 5)$.",
+              "alternativas": {
+                "A": "$-23x^2 + 2x$.",
+                "B": "$7x^2 + 1$.",
+                "C": "$7x^2 + 2x$.",
+                "D": "$12x^3 + 7x^2 + 2x$."
+              },
+              "correta": "C",
+              "explicacao": "Expandindo os dois produtos: $(6x^3 - 8x^2 + 2x) + (-6x^3 + 15x^2)$. Os termos $6x^3$ e $-6x^3$ se cancelam, e $-8x^2 + 15x^2 = 7x^2$. Resultado final: $7x^2 + 2x$."
+            }
+          ]
+        },
+        {
+          "id": "8-9_15-12",
+          "turma": "8º para o 9º Ano",
+          "semana": "Semana 1",
+          "data": "15/12",
+          "disciplina": "Português",
+          "titulo": "Argumentação, Tese e Coesão Referencial",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Todo texto argumentativo defende uma tese (ponto de vista central) apoiada por argumentos — e usa pronomes e sinônimos para retomar ideias sem ficar repetitivo.",
+            "topicos": [
+              {
+                "titulo": "Tese e Argumentos",
+                "regra": "A tese é a posição principal que o autor quer defender. Os argumentos são as justificativas, causas, consequências ou exemplos usados para sustentar essa tese.",
+                "exemplo": "Tese: \"Ciclovias precisam estar conectadas.\" | Argumento: \"Menos carros nas ruas reduzem congestionamentos.\""
+              },
+              {
+                "titulo": "Concessão e Explicação nos Conectivos",
+                "regra": "Conectivos concessivos (\"embora\", \"ainda que\") reconhecem um ponto aparente antes de apresentar a crítica principal. Conectivos explicativos/causais (\"pois\", \"porque\") introduzem a justificativa da afirmação anterior.",
+                "exemplo": "\"Embora pareça positiva (concessão), a medida é insuficiente, pois não liga os bairros (justificativa).\""
+              },
+              {
+                "titulo": "Coesão Referencial (Retomada de Termos)",
+                "regra": "Pronomes (\"ele\", \"-los\", \"esse\") e expressões equivalentes retomam palavras já citadas no texto. Para acertar a referência, volte à frase anterior e teste a substituição respeitando gênero e número.",
+                "exemplo": "\"Abrir quilômetros isolados... ligá-los aos bairros\" → \"-los\" retoma \"quilômetros isolados\"."
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "Ciclovias isoladas não resolvem o trânsito",
+            "paragrafos": [
+              "Nos últimos anos, várias cidades brasileiras pintaram faixas para bicicletas em avenidas movimentadas. Embora a iniciativa pareça positiva à primeira vista, trechos curtos e desconectados raramente convencem o morador a trocar o carro pela bicicleta no trajeto diário para a escola ou para o trabalho.",
+              "Para incentivar de fato esse meio de transporte, não basta abrir quilômetros isolados em áreas de lazer: é preciso ligá-los aos bairros residenciais, às escolas e aos terminais de ônibus. Quando o ciclista encontra segurança em todo o percurso, o benefício alcança a cidade inteira, pois menos veículos nas ruas significam menos congestionamento e ar mais limpo."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Qual alternativa apresenta corretamente a tese (ideia principal defendida) pelo autor do texto?",
+              "alternativas": {
+                "A": "As cidades brasileiras devem proibir a circulação de carros em avenidas movimentadas.",
+                "B": "Ciclovias só incentivam de verdade o transporte diário quando são seguras e conectadas aos pontos de circulação da cidade.",
+                "C": "As faixas para bicicletas devem ser instaladas exclusivamente em parques e áreas de lazer.",
+                "D": "Os moradores nunca aceitam trocar o carro pela bicicleta, mesmo com ruas seguras."
+              },
+              "correta": "B",
+              "explicacao": "O texto critica trechos curtos e desconectados e defende que as ciclovias só cumprem papel real no trânsito diário quando ligam bairros, escolas e terminais com segurança."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "No segundo parágrafo, no trecho \"é preciso ligá-los aos bairros residenciais\", o pronome \"-los\" retoma qual expressão mencionada anteriormente?",
+              "alternativas": {
+                "A": "\"quilômetros isolados\".",
+                "B": "\"bairros residenciais\".",
+                "C": "\"terminais de ônibus\".",
+                "D": "\"meio de transporte\"."
+              },
+              "correta": "A",
+              "explicacao": "O pronome masculino plural \"-los\" refere-se diretamente a \"quilômetros isolados\" (de ciclovia), que precisam ser conectados aos bairros, às escolas e aos terminais."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Na frase \"Embora a iniciativa pareça positiva à primeira vista, trechos curtos e desconectados raramente convencem o morador...\", o conectivo \"Embora\" tem a função de:",
+              "alternativas": {
+                "A": "apresentar a causa direta do aumento de congestionamentos.",
+                "B": "indicar o tempo exato em que as faixas foram pintadas.",
+                "C": "introduzir uma concessão, reconhecendo um aspecto aparente antes de apresentar a crítica central.",
+                "D": "concluir o argumento com um dado estatístico."
+              },
+              "correta": "C",
+              "explicacao": "\"Embora\" é uma conjunção concessiva: admite que pintar faixas parece algo positivo no primeiro momento, mas abre caminho para a crítica principal logo em seguida."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "No final do texto (\"pois menos veículos nas ruas significam menos congestionamento e ar mais limpo\"), o trecho introduzido pela palavra \"pois\" funciona como:",
+              "alternativas": {
+                "A": "uma justificativa que explica por que o benefício alcança a cidade inteira.",
+                "B": "uma contradição em relação ao que foi defendido no primeiro parágrafo.",
+                "C": "um exemplo de problema causado pelas bicicletas no trânsito.",
+                "D": "uma dúvida do autor sobre a utilidade dos terminais de ônibus."
+              },
+              "correta": "A",
+              "explicacao": "O conectivo \"pois\" introduz o argumento justificativo que sustenta a afirmação anterior de que toda a cidade se beneficia com percursos seguros para ciclistas."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "No início do segundo parágrafo, a expressão \"esse meio de transporte\" estabelece coesão com o primeiro parágrafo por meio de:",
+              "alternativas": {
+                "A": "repetição exata do termo \"avenidas movimentadas\".",
+                "B": "oposição direta ao termo \"trajeto diário\".",
+                "C": "comparação entre \"escola\" e \"trabalho\".",
+                "D": "retomada por expressão equivalente que substitui \"bicicleta\" evitando repetição."
+              },
+              "correta": "D",
+              "explicacao": "\"Esse meio de transporte\" usa uma expressão mais abrangente (hiperônimo) acompanhada de pronome demonstrativo para retomar \"bicicleta\" sem repetir a mesma palavra."
+            }
+          ]
+        },
+        {
+          "id": "8-9_16-12",
+          "turma": "8º para o 9º Ano",
+          "semana": "Semana 1",
+          "data": "16/12",
+          "disciplina": "Matemática",
+          "titulo": "Sistemas de Equações do 1º Grau (Adição, Substituição e Problemas)",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Antes de sair fazendo conta no sistema $2 \\times 2$, olhe qual método economiza trabalho: coeficientes opostos (como $+3y$ e $-3y$) pedem Adição; letra já isolada (como $y = 2x - 3$) pede Substituição!",
+            "topicos": [
+              {
+                "titulo": "Método da Adição",
+                "regra": "Some as duas equações termo a termo para eliminar uma incógnita. Se nenhuma incógnita tiver coeficientes opostos, multiplique uma das equações por um número conveniente antes de somar.",
+                "exemplo": "Em $\\begin{cases} 2x + y = 13 \\\\ 3x - y = 12 \\end{cases}$, somando obtemos $5x = 25 \\Rightarrow x = 5$ e $y = 3$."
+              },
+              {
+                "titulo": "Método da Substituição",
+                "regra": "Isole uma incógnita em uma das equações e substitua essa expressão na outra equação para ficar com apenas uma letra.",
+                "exemplo": "Em $\\begin{cases} y = x + 2 \\\\ 3x + 2y = 19 \\end{cases}$, substituímos $y$: $3x + 2(x + 2) = 19 \\Rightarrow 5x = 15 \\Rightarrow x = 3$ e $y = 5$."
+              },
+              {
+                "titulo": "Modelagem de Problemas com Sistemas",
+                "regra": "Escolha duas letras claras para as quantidades desconhecidas, traduza cada informação do enunciado em uma equação e confira se o enunciado pede $x$, $y$, a soma, a diferença ou a área.",
+                "exemplo": "\"Total de 18 veículos\" $\\Rightarrow b + t = 18$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Resolva pelo método da adição o sistema $\\begin{cases} 2x + 3y = 19 \\\\ 4x - 3y = 11 \\end{cases}$ e assinale o valor da soma $x + y$.",
+              "alternativas": { "A": "$2$.", "B": "$5$.", "C": "$8$.", "D": "$15$." },
+              "correta": "C",
+              "explicacao": "Somando as duas equações, $+3y$ e $-3y$ se cancelam: $6x = 30 \\Rightarrow x = 5$. Substituindo na 1ª equação: $2(5) + 3y = 19 \\Rightarrow 3y = 9 \\Rightarrow y = 3$. Logo, $x + y = 5 + 3 = 8$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Utilizando o método da substituição, determine o par ordenado $(x, y)$ que é solução do sistema $\\begin{cases} y = 2x - 3 \\\\ 3x + 2y = 22 \\end{cases}$:",
+              "alternativas": { "A": "$(3, 3)$.", "B": "$(4, 5)$.", "C": "$(5, 4)$.", "D": "$(6, 9)$." },
+              "correta": "B",
+              "explicacao": "Substituindo $y = 2x - 3$ na 2ª equação: $3x + 2(2x - 3) = 22 \\Rightarrow 3x + 4x - 6 = 22 \\Rightarrow 7x = 28 \\Rightarrow x = 4$. Assim, $y = 2(4) - 3 = 5$, resultando no par $(4, 5)$."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Em uma papelaria, $3$ cadernos e $2$ canetas custam R$ 47,00, enquanto $5$ cadernos e $2$ canetas do mesmo modelo custam R$ 73,00. Qual é o preço de $1$ caderno e de $1$ caneta, respectivamente?",
+              "alternativas": {
+                "A": "R$ 11,00 e R$ 7,00.",
+                "B": "R$ 12,00 e R$ 5,50.",
+                "C": "R$ 13,00 e R$ 6,00.",
+                "D": "R$ 13,00 e R$ 4,00."
+              },
+              "correta": "D",
+              "explicacao": "Montando $\\begin{cases} 3c + 2k = 47 \\\\ 5c + 2k = 73 \\end{cases}$ e subtraindo a 1ª equação da 2ª: $2c = 26 \\Rightarrow c = 13$. Substituindo na 1ª: $3(13) + 2k = 47 \\Rightarrow 2k = 8 \\Rightarrow k = 4$. Logo, R$ 13,00 e R$ 4,00."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Em um bicicletário de uma escola há bicicletas ($2$ rodas) e triciclos infantis ($3$ rodas), totalizando $18$ veículos e $43$ rodas. Quantos triciclos há nesse bicicletário?",
+              "alternativas": { "A": "$7$ triciclos.", "B": "$9$ triciclos.", "C": "$11$ triciclos.", "D": "$14$ triciclos." },
+              "correta": "A",
+              "explicacao": "Temos $b + t = 18$ e $2b + 3t = 43$. Multiplicando a 1ª por $-2$: $-2b - 2t = -36$. Somando à 2ª equação: $t = 43 - 36 = 7$ triciclos."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "O perímetro de uma horta retangular é $54$ metros. Sabendo que o comprimento mede $7$ metros a mais que a largura, qual é a área dessa horta?",
+              "alternativas": {
+                "A": "$140\\text{ m}^2$.",
+                "B": "$170\\text{ m}^2$.",
+                "C": "$182\\text{ m}^2$.",
+                "D": "$210\\text{ m}^2$."
+              },
+              "correta": "B",
+              "explicacao": "Como o perímetro é $2c + 2l = 54$, o semiperímetro é $c + l = 27$. Junto com $c - l = 7$, somamos as duas equações: $2c = 34 \\Rightarrow c = 17$ m, e $l = 27 - 17 = 10$ m. A área é $17 \\times 10 = 170\\text{ m}^2$."
+            }
+          ]
+        },
+        {
+          "id": "8-9_17-12",
+          "turma": "8º para o 9º Ano",
+          "semana": "Semana 1",
+          "data": "17/12",
+          "disciplina": "Ciências",
+          "titulo": "Eletricidade no Cotidiano: Circuitos, Potência e Consumo",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Aparelhos que produzem calor (como chuveiro elétrico e ferro de passar) têm potência muito alta e costumam ser os maiores vilões da conta de luz!",
+            "topicos": [
+              {
+                "titulo": "Circuito Elétrico, Condutores e Isolantes",
+                "regra": "A corrente elétrica só circula em um circuito fechado (caminho contínuo entre fonte, fios e aparelho). Metais (como cobre) são bons condutores; plástico e borracha são isolantes que protegem contra choques.",
+                "exemplo": "Um interruptor desligado abre o circuito e interrompe imediatamente a corrente."
+              },
+              {
+                "titulo": "Circuito em Série vs. Circuito em Paralelo",
+                "regra": "Em série, há apenas um caminho para a corrente — se uma lâmpada queima, todas apagam. Em paralelo, cada ramo é independente — se um aparelho desliga ou queima, os demais continuam funcionando.",
+                "exemplo": "As tomadas e lâmpadas das casas são ligadas em paralelo."
+              },
+              {
+                "titulo": "Potência Elétrica e Consumo em kWh",
+                "regra": "Potência ($P$) indica a rapidez com que o aparelho transforma energia (em watt, $\\text{W}$, ou quilowatt, $\\text{kW}$, onde $1\\text{ kW} = 1\\,000\\text{ W}$). O consumo elétrico é $E = P \\times \\Delta t$ (com $P$ em $\\text{kW}$ e $\\Delta t$ em horas).",
+                "exemplo": "Um aparelho de $2\\,000\\text{ W}$ ($2\\text{ kW}$) ligado por $3$ horas consome $2 \\times 3 = 6\\text{ kWh}$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Em uma residência, quando a lâmpada da cozinha queima, a geladeira e as lâmpadas dos quartos continuam funcionando normalmente. Isso acontece porque a instalação elétrica das casas é feita principalmente:",
+              "alternativas": {
+                "A": "em circuito aberto, sem passagem de corrente elétrica.",
+                "B": "em circuito em série, com um único caminho para a corrente.",
+                "C": "em circuito em paralelo, oferecendo caminhos independentes para cada aparelho.",
+                "D": "apenas com materiais isolantes no interior dos fios."
+              },
+              "correta": "C",
+              "explicacao": "Na ligação em paralelo, cada lâmpada ou tomada tem seu próprio caminho para a corrente elétrica; assim, a falha de um aparelho não interrompe o funcionamento dos outros."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Qual transformação principal de energia ocorre durante o funcionamento de um chuveiro elétrico comum?",
+              "alternativas": {
+                "A": "Energia elétrica em energia térmica (calor).",
+                "B": "Energia térmica em energia luminosa.",
+                "C": "Energia sonora em energia elétrica.",
+                "D": "Energia mecânica em energia química."
+              },
+              "correta": "A",
+              "explicacao": "O chuveiro elétrico é um aparelho resistivo cuja função principal é converter energia elétrica em energia térmica para aquecer a água."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Ao colocar um interruptor de parede na posição \"desligado\", a lâmpada do quarto se apaga imediatamente. Do ponto de vista físico, o que o interruptor faz ao ser desligado?",
+              "alternativas": {
+                "A": "Elimina todos os elétrons existentes nos fios de cobre.",
+                "B": "Transforma o fio metálico em um material isolante permanente.",
+                "C": "Reduz a potência da lâmpada pela metade.",
+                "D": "Abre o circuito elétrico, interrompendo o caminho contínuo da corrente."
+              },
+              "correta": "D",
+              "explicacao": "A corrente elétrica exige um circuito fechado para circular. Ao desligar o interruptor, os contatos internos se separam, abrindo o circuito e cessando a passagem de corrente."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Uma família utiliza um ferro de passar roupas de potência igual a $1\\,500\\text{ W}$ ($1,5\\text{ kW}$) durante $2$ horas em um sábado. Qual foi o consumo de energia elétrica desse aparelho nesse dia?",
+              "alternativas": {
+                "A": "$0,75\\text{ kWh}$.",
+                "B": "$3,0\\text{ kWh}$.",
+                "C": "$30\\text{ kWh}$.",
+                "D": "$3\\,000\\text{ kWh}$."
+              },
+              "correta": "B",
+              "explicacao": "Usando $E = P \\times \\Delta t$ com $P = 1,5\\text{ kW}$ e $\\Delta t = 2\\text{ h}$, obtemos $E = 1,5 \\times 2 = 3,0\\text{ kWh}$."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Um chuveiro elétrico tem potência de $4\\,000\\text{ W}$ ($4\\text{ kW}$) e é usado por uma família durante $30$ minutos ($0,5$ hora) todos os dias. Em um mês de $30$ dias, qual será o consumo total de energia desse chuveiro e quanto ele custará, sabendo que $1\\text{ kWh}$ custa R$ 0,80?",
+              "alternativas": {
+                "A": "$30\\text{ kWh}$ e R$ 24,00.",
+                "B": "$60\\text{ kWh}$ e R$ 60,00.",
+                "C": "$60\\text{ kWh}$ e R$ 48,00.",
+                "D": "$120\\text{ kWh}$ e R$ 96,00."
+              },
+              "correta": "C",
+              "explicacao": "Por dia, o chuveiro consome $4\\text{ kW} \\times 0,5\\text{ h} = 2\\text{ kWh}$. Em $30$ dias, o consumo é $2 \\times 30 = 60\\text{ kWh}$. Multiplicando pela tarifa: $60 \\times 0,80 =$ R$ 48,00."
+            }
+          ]
+        },
+        {
+          "id": "8-9_18-12",
+          "turma": "8º para o 9º Ano",
+          "semana": "Semana 1",
+          "data": "18/12",
+          "disciplina": "Português",
+          "titulo": "Transitividade Verbal, Complementos e Vozes Verbais",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Para diferenciar Objeto Direto de Objeto Indireto, olhe se o verbo exige preposição obrigatória antes do complemento: sem preposição = direto; com preposição (\"de\", \"a\", \"em\", \"para\") = indireto.",
+            "topicos": [
+              {
+                "titulo": "Transitividade Verbal e Complementos",
+                "regra": "Verbo transitivo direto (VTD) pede objeto direto (sem preposição obrigatória). Verbo transitivo indireto (VTI) pede objeto indireto (com preposição obrigatória). Verbo transitivo direto e indireto (VTDI) pede os dois complementos ao mesmo tempo.",
+                "exemplo": "\"Os alunos enviaram uma proposta (OD) à coordenação (OI).\""
+              },
+              {
+                "titulo": "Voz Ativa vs. Voz Passiva Analítica",
+                "regra": "Na voz ativa, o sujeito pratica a ação. Na voz passiva analítica (verbo \"ser\" + particípio), o sujeito recebe/sofre a ação, e quem pratica a ação aparece como agente da passiva (iniciado por \"por\" ou \"pelo/pela\").",
+                "exemplo": "Voz passiva: \"A ideia foi aprovada pela direção.\" → Voz ativa: \"A direção aprovou a ideia.\""
+              },
+              {
+                "titulo": "Voz Reflexiva",
+                "regra": "Na voz reflexiva, o sujeito pratica e recebe a ação ao mesmo tempo, usando pronomes como \"se\", \"me\" ou \"nos\".",
+                "exemplo": "\"Os alunos prepararam-se para as oficinas.\""
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "O projeto do laboratório de informática",
+            "paragrafos": [
+              "No início do semestre, os estudantes do oitavo ano enviaram uma proposta à coordenação da escola. Eles precisavam de computadores revisados para o clube de programação, que crescia rapidamente.",
+              "A ideia foi aprovada pela direção na semana seguinte. Com apoio de um técnico voluntário, os próprios alunos organizaram as bancadas, instalaram sistemas leves e prepararam-se para oferecer oficinas gratuitas às turmas mais novas."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Na oração \"os próprios alunos organizaram as bancadas\", o verbo \"organizaram\" é transitivo direto porque:",
+              "alternativas": {
+                "A": "possui sentido completo e dispensa qualquer complemento.",
+                "B": "exige um complemento ligado diretamente ao verbo, sem preposição obrigatória (\"as bancadas\").",
+                "C": "exige obrigatoriamente a preposição \"de\" antes do complemento.",
+                "D": "indica uma ação sofrida pelo sujeito \"os próprios alunos\"."
+              },
+              "correta": "B",
+              "explicacao": "Quem organiza, organiza algo. O complemento \"as bancadas\" liga-se ao verbo sem preposição obrigatória, caracterizando um verbo transitivo direto com objeto direto."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Na frase \"Eles precisavam de computadores revisados\", como se classificam o verbo \"precisavam\" e o termo \"de computadores revisados\", respectivamente?",
+              "alternativas": {
+                "A": "Verbo intransitivo e sujeito simples.",
+                "B": "Verbo transitivo direto e objeto direto.",
+                "C": "Verbo transitivo indireto e objeto indireto.",
+                "D": "Verbo de ligação e predicativo do sujeito."
+              },
+              "correta": "C",
+              "explicacao": "Quem precisa, precisa DE algo. Como o verbo exige a preposição \"de\" para ligar-se ao complemento, trata-se de verbo transitivo indireto acompanhado de objeto indireto."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Observe a primeira frase do texto: \"os estudantes do oitavo ano enviaram uma proposta à coordenação da escola.\" Nesse contexto, quais são, respectivamente, o objeto direto e o objeto indireto do verbo \"enviaram\"?",
+              "alternativas": {
+                "A": "\"uma proposta\" (objeto direto) e \"à coordenação da escola\" (objeto indireto).",
+                "B": "\"os estudantes\" (objeto direto) e \"uma proposta\" (objeto indireto).",
+                "C": "\"à coordenação da escola\" (objeto direto) e \"uma proposta\" (objeto indireto).",
+                "D": "\"No início do semestre\" (objeto direto) e \"do oitavo ano\" (objeto indireto)."
+              },
+              "correta": "A",
+              "explicacao": "Quem envia, envia algo (\"uma proposta\" = objeto direto, sem preposição) a alguém (\"à coordenação da escola\" = objeto indireto, introduzido pela preposição \"a\" fundida com o artigo \"a\")."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Releia o trecho \"A ideia foi aprovada pela direção na semana seguinte.\" Qual é a voz verbal dessa oração e qual termo exerce a função de agente da passiva?",
+              "alternativas": {
+                "A": "Voz ativa; agente da passiva: \"A ideia\".",
+                "B": "Voz reflexiva; agente da passiva: \"na semana seguinte\".",
+                "C": "Voz passiva; agente da passiva: \"A ideia\".",
+                "D": "Voz passiva; agente da passiva: \"pela direção\"."
+              },
+              "correta": "D",
+              "explicacao": "O sujeito \"A ideia\" sofre a ação de ser aprovada (voz passiva analítica: \"foi aprovada\"), enquanto \"pela direção\" indica quem praticou a ação (agente da passiva)."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Passando a oração \"A ideia foi aprovada pela direção\" para a voz ativa e mantendo exatamente o mesmo tempo verbal, obtém-se corretamente:",
+              "alternativas": {
+                "A": "A direção aprova a ideia.",
+                "B": "A direção aprovou a ideia.",
+                "C": "A direção aprovará a ideia.",
+                "D": "A ideia aprovou a direção."
+              },
+              "correta": "B",
+              "explicacao": "Na passagem para a voz ativa, o agente da passiva (\"a direção\") vira sujeito, o sujeito paciente (\"a ideia\") vira objeto direto e o verbo mantém o pretérito perfeito do indicativo (\"foi aprovada\" → \"aprovou\")."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

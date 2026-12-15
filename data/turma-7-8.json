@@ -1,0 +1,455 @@
+{
+  "turma": "7º para o 8º Ano",
+  "turma_id": "7-8",
+  "semanas": [
+    {
+      "semana": "Semana 1",
+      "atividades": [
+        {
+          "id": "7-8_14-12",
+          "turma": "7º para o 8º Ano",
+          "semana": "Semana 1",
+          "data": "14/12",
+          "disciplina": "Português",
+          "titulo": "Leitura Crítica: Fato, Opinião e Sentido Figurado",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Fato pode ser provado ou medido; opinião expressa um julgamento de valor (como \"melhor\", \"pior\", \"incrível\"). Saber separar os dois é a base da leitura crítica.",
+            "topicos": [
+              {
+                "titulo": "Fato vs. Opinião",
+                "regra": "Fato é um acontecimento real, número ou dado verificável. Opinião é o ponto de vista de alguém, muitas vezes sinalizado por expressões como \"na visão de\", \"acredita que\" ou adjetivos avaliativos.",
+                "exemplo": "\"Foram plantadas 42 mudas\" (fato) vs. \"Essa foi a melhor ideia do bairro\" (opinião)."
+              },
+              {
+                "titulo": "Sentido Literal (Denotativo) vs. Figurado (Conotativo)",
+                "regra": "No sentido literal, a palavra tem seu significado comum de dicionário. No sentido figurado, ela ganha valor expressivo ou comparativo para dar mais força à descrição.",
+                "exemplo": "\"O forno da padaria está quente\" (literal) vs. \"A praça virou um forno sob o sol\" (figurado)."
+              },
+              {
+                "titulo": "Fontes e Credibilidade no Texto",
+                "regra": "Citar dados de associações, pesquisas ou especialistas serve para dar credibilidade a uma informação, diferenciando-a de um simples boato.",
+                "exemplo": "\"De acordo com dados da associação de bairro...\" reforça que a informação foi levantada, não inventada."
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "A praça que ganhou sombra de volta",
+            "paragrafos": [
+              "Há dois anos, a Praça das Palmeiras era evitada pelos moradores durante a tarde. Sem árvores suficientes, os bancos de concreto ferviam sob o sol das duas horas, transformando o lugar em um verdadeiro forno a céu aberto.",
+              "Em março do ano passado, estudantes de duas escolas vizinhas e comerciantes da rua organizaram um mutirão e plantaram quarenta e duas mudas nativas ao redor das calçadas. Hoje, de acordo com dados da associação de bairro, o movimento de famílias no fim da tarde quase triplicou. Na visão de Dona Lúcia, dona de uma padaria em frente à praça, essa foi a melhor iniciativa comunitária da última década."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Qual trecho do texto apresenta claramente uma opinião, e não um fato comprovável?",
+              "alternativas": {
+                "A": "\"estudantes de duas escolas vizinhas e comerciantes da rua organizaram um mutirão\"",
+                "B": "\"plantaram quarenta e duas mudas nativas ao redor das calçadas\"",
+                "C": "\"essa foi a melhor iniciativa comunitária da última década\"",
+                "D": "\"o movimento de famílias no fim da tarde quase triplicou\""
+              },
+              "correta": "C",
+              "explicacao": "A avaliação de que a ação foi \"a melhor iniciativa comunitária da última década\" expressa um julgamento pessoal atribuído a Dona Lúcia (\"Na visão de...\"), caracterizando opinião."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "No trecho \"os bancos de concreto ferviam sob o sol das duas horas, transformando o lugar em um verdadeiro forno a céu aberto\", o autor emprega sentido figurado para:",
+              "alternativas": {
+                "A": "informar que a água dos bancos atingia o ponto de ebulição todos os dias.",
+                "B": "enfatizar de maneira expressiva o calor intenso sentido na praça à tarde.",
+                "C": "mostrar que os comerciantes instalaram fornos de padaria ao redor da praça.",
+                "D": "criticar o trabalho feito pelos estudantes durante o plantio das mudas."
+              },
+              "correta": "B",
+              "explicacao": "Os verbos e imagens (\"ferviam\", \"forno a céu aberto\") não são literais; servem para intensificar a sensação de calor extremo na praça antes do plantio das árvores."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "De acordo com o texto, qual foi o principal resultado observado na praça após o mutirão de plantio?",
+              "alternativas": {
+                "A": "As escolas vizinhas passaram a realizar suas aulas nos bancos de concreto.",
+                "B": "A associação de bairro substituiu as mudas nativas por bancos novos.",
+                "C": "A frequência de famílias no local durante o fim da tarde aumentou significativamente.",
+                "D": "Os comerciantes fecharam as lojas da rua durante o horário da tarde."
+              },
+              "correta": "C",
+              "explicacao": "O segundo parágrafo informa que, segundo dados da associação de bairro, o movimento de famílias no fim da tarde quase triplicou após o plantio."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "A expressão \"de acordo com dados da associação de bairro\" tem como principal função no texto:",
+              "alternativas": {
+                "A": "indicar uma fonte que dá credibilidade à informação sobre o aumento de visitantes.",
+                "B": "demonstrar que o autor duvida do resultado do mutirão comunitário.",
+                "C": "provar que a associação de bairro impediu novos plantios na calçada.",
+                "D": "apresentar uma opinião pessoal sem qualquer observação prática."
+              },
+              "correta": "A",
+              "explicacao": "Ao citar dados de uma instituição local, o texto fundamenta a afirmação de que o movimento quase triplicou, dando respaldo factual ao dado."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Observando a organização dos dois parágrafos, nota-se que o texto foi estruturado principalmente a partir de:",
+              "alternativas": {
+                "A": "um manual passo a passo sobre como cultivar mudas nativas em calçadas.",
+                "B": "um contraste entre o problema do passado (calor e abandono) e a melhoria alcançada com a ação coletiva.",
+                "C": "uma sequência de críticas contra os moradores que frequentam a padaria de Dona Lúcia.",
+                "D": "uma narrativa de ficção científica sem ligação entre os acontecimentos citados."
+              },
+              "correta": "B",
+              "explicacao": "O 1º parágrafo descreve o cenário negativo de dois anos atrás; o 2º apresenta a ação comunitária e seus resultados positivos, construindo um contraste claro de \"antes e depois\"."
+            }
+          ]
+        },
+        {
+          "id": "7-8_15-12",
+          "turma": "7º para o 8º Ano",
+          "semana": "Semana 1",
+          "data": "15/12",
+          "disciplina": "Matemática",
+          "titulo": "Números Inteiros (Z): Reta, Módulo e Soma Algébrica",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Na reta numérica, quem está mais à direita é sempre maior (por isso $-2 > -9$). E na soma/subtração, pense sempre em \"tenho ($+$)\" e \"devo ($-$)\" — nunca use jogo de sinais para somar!",
+            "topicos": [
+              {
+                "titulo": "Reta Numérica, Módulo e Oposto",
+                "regra": "O conjunto dos inteiros é $\\mathbb{Z} = \\{\\dots, -3, -2, -1, 0, +1, +2, +3, \\dots\\}$. O módulo $|a|$ é a distância do número até o zero (sempre positivo ou zero). O oposto apenas troca o sinal do número.",
+                "exemplo": "$|-12| = 12$ | Oposto de $-7$ é $+7$ | Na reta: $-10 < -3 < 0 < +4$."
+              },
+              {
+                "titulo": "Soma e Subtração (\"Tenho $+$ e Devo $-$\")",
+                "regra": "Sinais iguais: some os valores e repita o sinal. Sinais diferentes: subtraia (maior menos menor em módulo) e mantenha o sinal do número de maior módulo.",
+                "exemplo": "$-6 - 9 = -15$ | $-14 + 9 = -5$ | $+18 - 11 = +7$."
+              },
+              {
+                "titulo": "Eliminação de Parênteses",
+                "regra": "Sinal $+$ antes dos parênteses mantém o sinal de dentro; sinal $-$ antes dos parênteses inverte o sinal de dentro.",
+                "exemplo": "$(-8) - (-5) + (-3) = -8 + 5 - 3 = -11 + 5 = -6$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Em uma lista de temperaturas registradas em cinco cidades durante o inverno, apareceram os valores $-9^\\circ\\text{C}$, $+2^\\circ\\text{C}$, $-14^\\circ\\text{C}$, $0^\\circ\\text{C}$ e $-3^\\circ\\text{C}$. Qual alternativa apresenta essas temperaturas em ordem crescente (da menor para a maior)?",
+              "alternativas": {
+                "A": "$-3^\\circ\\text{C},\\ -9^\\circ\\text{C},\\ -14^\\circ\\text{C},\\ 0^\\circ\\text{C},\\ +2^\\circ\\text{C}$.",
+                "B": "$-14^\\circ\\text{C},\\ -9^\\circ\\text{C},\\ -3^\\circ\\text{C},\\ 0^\\circ\\text{C},\\ +2^\\circ\\text{C}$.",
+                "C": "$0^\\circ\\text{C},\\ +2^\\circ\\text{C},\\ -3^\\circ\\text{C},\\ -9^\\circ\\text{C},\\ -14^\\circ\\text{C}$.",
+                "D": "$-14^\\circ\\text{C},\\ -3^\\circ\\text{C},\\ -9^\\circ\\text{C},\\ 0^\\circ\\text{C},\\ +2^\\circ\\text{C}$."
+              },
+              "correta": "B",
+              "explicacao": "Quanto mais à esquerda na reta numérica, menor é o número inteiro. Assim, $-14 < -9 < -3 < 0 < +2$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Qual é o valor da expressão numérica $|-18| - |+7| + (-15)$?",
+              "alternativas": { "A": "$-40$.", "B": "$-10$.", "C": "$-4$.", "D": "$+26$." },
+              "correta": "C",
+              "explicacao": "Calculando primeiro os módulos: $|-18| = 18$ e $|+7| = 7$. Eliminando os parênteses, temos $18 - 7 - 15 = 11 - 15 = -4$."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Eliminando corretamente os parênteses, determine o resultado de $(-23) - (-14) + (-8) - (+5)$.",
+              "alternativas": { "A": "$-22$.", "B": "$-12$.", "C": "$+22$.", "D": "$-50$." },
+              "correta": "A",
+              "explicacao": "Eliminando os parênteses: $-23 + 14 - 8 - 5$. Agrupando positivos ($+14$) e negativos ($-23 - 8 - 5 = -36$), obtemos $+14 - 36 = -22$."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Em um laboratório de refrigeração, uma câmara estava regulada a $-11^\\circ\\text{C}$. Após um teste de aquecimento, a temperatura subiu para $+16^\\circ\\text{C}$. Qual foi a variação total de temperatura (diferença entre a temperatura final e a inicial)?",
+              "alternativas": { "A": "$5^\\circ\\text{C}$.", "B": "$25^\\circ\\text{C}$.", "C": "$-27^\\circ\\text{C}$.", "D": "$27^\\circ\\text{C}$." },
+              "correta": "D",
+              "explicacao": "A variação de temperatura é dada por $T_{\\text{final}} - T_{\\text{inicial}} = (+16) - (-11) = 16 + 11 = 27^\\circ\\text{C}$."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "A conta bancária de Mariana estava com saldo de -R$ 245,00 (negativo). No início do mês, ela recebeu um depósito de R$ 510,00, pagou duas contas — uma de R$ 180,00 e outra de R$ 135,00 — e, por fim, fez um saque de R$ 90,00. Qual passou a ser o saldo final de Mariana?",
+              "alternativas": { "A": "-R$ 50,00.", "B": "-R$ 140,00.", "C": "+R$ 50,00.", "D": "+R$ 140,00." },
+              "correta": "B",
+              "explicacao": "Somando todas as saídas e o saldo negativo inicial: $-245 - 180 - 135 - 90 = -650$. Com o depósito de $+510$, o saldo final é $+510 - 650 =$ -R$ 140,00."
+            }
+          ]
+        },
+        {
+          "id": "7-8_16-12",
+          "turma": "7º para o 8º Ano",
+          "semana": "Semana 1",
+          "data": "16/12",
+          "disciplina": "Ciências",
+          "titulo": "Calor, Temperatura e Propagação Térmica",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Temperatura mede a agitação das partículas de um corpo; calor é a energia térmica que viaja sempre do corpo mais quente para o mais frio até igualar as temperaturas.",
+            "topicos": [
+              {
+                "titulo": "Temperatura, Calor e Equilíbrio Térmico",
+                "regra": "Quando dois corpos com temperaturas diferentes entram em contato, o mais quente transfere calor para o mais frio até ambos atingirem a mesma temperatura (equilíbrio térmico).",
+                "exemplo": "Ao colocar gelo em um copo de suco, o suco transfere calor para o gelo (o gelo não transfere \"frio\")."
+              },
+              {
+                "titulo": "Os 3 Processos de Propagação de Calor",
+                "regra": "Condução ocorre principalmente em sólidos (partícula a partícula). Convecção ocorre em fluidos (líquidos e gases), quando a parte quente sobe e a fria desce. Irradiação ocorre por ondas eletromagnéticas e funciona até no vácuo.",
+                "exemplo": "Colher esquentando na panela (condução) | Ar-condicionado resfriando o quarto (convecção) | Calor do Sol chegando à Terra (irradiação)."
+              },
+              {
+                "titulo": "Condutores e Isolantes Térmicos",
+                "regra": "Condutores térmicos (como metais) facilitam a passagem rápida de calor. Isolantes térmicos (como madeira, plástico, isopor e tecidos) dificultam essa troca.",
+                "exemplo": "Panelas são de metal (condutor) para cozinhar rápido, mas os cabos são de plástico ou madeira (isolante) para proteger as mãos."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Qual alternativa apresenta corretamente a diferença entre temperatura e calor?",
+              "alternativas": {
+                "A": "Temperatura é o calor preso no gelo, e calor é apenas a sensação de frio.",
+                "B": "Temperatura mede o grau de agitação das partículas de um corpo; calor é a energia térmica em trânsito do corpo mais quente para o mais frio.",
+                "C": "Temperatura e calor são exatamente a mesma grandeza física.",
+                "D": "Calor é a energia que sempre se move do corpo mais frio para o corpo mais quente."
+              },
+              "correta": "B",
+              "explicacao": "Temperatura está ligada à agitação térmica das partículas; já calor é energia em trânsito transferida espontaneamente do corpo de maior temperatura para o de menor temperatura."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Uma colher de metal é deixada encostada na borda de uma panela de sopa quente. Após alguns minutos, o cabo da colher — mesmo sem tocar diretamente na sopa — fica bem quente. O principal processo de propagação de calor responsável por aquecer o cabo é a:",
+              "alternativas": { "A": "irradiação térmica.", "B": "convecção térmica.", "C": "condução térmica.", "D": "condensação." },
+              "correta": "C",
+              "explicacao": "Na condução térmica, a energia passa de partícula em partícula ao longo de um material sólido, processo muito eficiente em metais como o aço e o alumínio."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Por que os aparelhos de ar-condicionado são instalados preferencialmente na parte superior das paredes de uma sala?",
+              "alternativas": {
+                "A": "Porque o ar frio, sendo mais denso, tende a descer enquanto o ar quente, menos denso, sobe, gerando correntes de convecção que resfriam todo o ambiente.",
+                "B": "Porque o calor do teto só pode ser bloqueado por condução direta.",
+                "C": "Porque o ar frio sempre sobe em direção ao teto e empurra o ar quente para o piso.",
+                "D": "Porque a irradiação térmica só funciona quando o aparelho está acima da cabeça das pessoas."
+              },
+              "correta": "A",
+              "explicacao": "Instalar o ar-condicionado no alto aproveita a convecção: o ar resfriado fica mais denso e desce, enquanto o ar quente sobe para ser resfriado pelo aparelho."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "O calor emitido pelo Sol atravessa o vácuo do espaço e chega até a Terra, tornando possível a vida no planeta. O processo de transferência térmica que não depende de um meio material para acontecer é chamado de:",
+              "alternativas": { "A": "condução.", "B": "convecção.", "C": "solidificação.", "D": "irradiação." },
+              "correta": "D",
+              "explicacao": "Condução e convecção exigem matéria (sólidos ou fluidos). Apenas a irradiação (ondas eletromagnéticas) consegue propagar energia térmica através do vácuo."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Em uma manhã fria, uma pessoa descalça pisa com um pé sobre um tapete de tecido e com o outro sobre o piso de cerâmica do mesmo quarto. Embora ambos estejam na mesma temperatura ambiente, o piso parece muito mais gelado. A explicação científica correta é que:",
+              "alternativas": {
+                "A": "a cerâmica fica sempre vários graus mais fria do que o ar do quarto.",
+                "B": "o tapete gera calor próprio por meio de combustão lenta.",
+                "C": "a cerâmica é melhor condutora térmica que o tecido e retira calor do pé mais rapidamente.",
+                "D": "o pé transfere frio para o tapete e recebe frio da cerâmica."
+              },
+              "correta": "C",
+              "explicacao": "Como o pé está mais quente que o ambiente, ele perde calor para os dois objetos; porém, a cerâmica conduz calor muito mais rápido do que o tecido, provocando a sensação de estar mais gelada."
+            }
+          ]
+        },
+        {
+          "id": "7-8_17-12",
+          "turma": "7º para o 8º Ano",
+          "semana": "Semana 1",
+          "data": "17/12",
+          "disciplina": "Matemática",
+          "titulo": "Multiplicação, Divisão, Potências e Expressões em Z",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Na multiplicação e na divisão vale o Jogo de Sinais (sinais iguais dá $+$; sinais diferentes dá $-$). E cuidado nas potências: $(-3)^2 = +9$, mas $-3^2 = -9$ porque o sinal ficou fora dos parênteses!",
+            "topicos": [
+              {
+                "titulo": "Multiplicação e Divisão (\"Jogo de Sinais\")",
+                "regra": "Multiplique ou divida os valores absolutos e aplique o jogo de sinais: $(+)\\cdot(+) = (+)$, $(-)\\cdot(-) = (+)$, $(+)\\cdot(-) = (-)$ e $(-)\\cdot(+) = (-)$. A mesma regra vale para a divisão.",
+                "exemplo": "$(-6) \\cdot (-4) = +24$ | $(+36) \\div (-9) = -4$."
+              },
+              {
+                "titulo": "Potenciação com Base Negativa",
+                "regra": "Com parênteses envolvendo o sinal: expoente par gera resultado positivo ($+$); expoente ímpar gera resultado negativo ($-$). Sem parênteses, o sinal negativo fica fora e é repetido no resultado.",
+                "exemplo": "$(-4)^2 = (-4)\\cdot(-4) = +16$, mas $-4^2 = -(4\\cdot 4) = -16$ | $(-2)^3 = -8$."
+              },
+              {
+                "titulo": "Ordem em Expressões Numéricas",
+                "regra": "Resolva nesta ordem: 1º) potências e raízes; 2º) multiplicações e divisões; 3º) somas e subtrações, respeitando parênteses $()$, colchetes $[]$ e chaves $\\{\\}$.",
+                "exemplo": "$15 - (-4) \\cdot 3 + (-2)^3 = 15 - (-12) + (-8) = 15 + 12 - 8 = 19$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Calcule o resultado da expressão: $(-4) \\cdot (+6) \\cdot (-2) + (-36) \\div (+9)$.",
+              "alternativas": { "A": "$-52$.", "B": "$-44$.", "C": "$+44$.", "D": "$+52$." },
+              "correta": "C",
+              "explicacao": "Primeiro multiplicamos: $(-4) \\cdot (+6) = -24$, e $(-24) \\cdot (-2) = +48$. Na divisão: $(-36) \\div (+9) = -4$. Por fim: $+48 + (-4) = 48 - 4 = +44$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Atenção aos parênteses! Qual é o valor da expressão $(-6)^2 - 6^2 + (-2)^3$?",
+              "alternativas": { "A": "$-80$.", "B": "$-8$.", "C": "$+8$.", "D": "$+64$." },
+              "correta": "B",
+              "explicacao": "Temos $(-6)^2 = +36$, enquanto $-6^2 = -(6 \\cdot 6) = -36$ e $(-2)^3 = -8$. Substituindo: $+36 - 36 + (-8) = 0 - 8 = -8$."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Em um torneio de jogos de lógica, cada vitória vale $+5$ pontos e cada derrota vale $-3$ pontos. Uma equipe disputou $26$ partidas, venceu $9$ e perdeu todas as demais. Qual foi a pontuação final dessa equipe?",
+              "alternativas": { "A": "$-6$ pontos.", "B": "$+6$ pontos.", "C": "$-33$ pontos.", "D": "$+96$ pontos." },
+              "correta": "A",
+              "explicacao": "Se a equipe venceu $9$ das $26$ partidas, ela perdeu $26 - 9 = 17$ partidas. Pontuação: $9 \\cdot (+5) + 17 \\cdot (-3) = +45 - 51 = -6$ pontos."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Resolva a expressão numérica com colchetes: $18 - [(-24) \\div (+6) - (-3)^2]$.",
+              "alternativas": { "A": "$5$.", "B": "$13$.", "C": "$23$.", "D": "$31$." },
+              "correta": "D",
+              "explicacao": "Dentro dos colchetes: $(-24) \\div (+6) = -4$ e $(-3)^2 = +9$, logo $[-4 - (+9)] = [-4 - 9] = [-13]$. Eliminando os colchetes: $18 - [-13] = 18 + 13 = 31$."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "O produto de dois números inteiros é $-72$. Sabendo que um desses números é $-9$, qual é o valor do dobro da soma desses dois números?",
+              "alternativas": { "A": "$-34$.", "B": "$-2$.", "C": "$-1$.", "D": "$+2$." },
+              "correta": "B",
+              "explicacao": "O outro número é $(-72) \\div (-9) = +8$. A soma dos dois números é $(-9) + (+8) = -1$. O dobro dessa soma é $2 \\cdot (-1) = -2$."
+            }
+          ]
+        },
+        {
+          "id": "7-8_18-12",
+          "turma": "7º para o 8º Ano",
+          "semana": "Semana 1",
+          "data": "18/12",
+          "disciplina": "Português",
+          "titulo": "Sujeito, Predicado e Concordância Verbal",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Para achar o sujeito sem errar, pergunte \"quem?\" ou \"o quê?\" ao verbo — mesmo quando o sujeito estiver escondido no final da frase!",
+            "topicos": [
+              {
+                "titulo": "Sujeito e Núcleo do Sujeito",
+                "regra": "Sujeito é o termo sobre o qual o verbo declara algo; núcleo é a palavra principal do sujeito. Pode ser simples (1 núcleo), composto (2 ou mais núcleos) ou oculto/desinencial (identificado pela terminação do verbo).",
+                "exemplo": "\"A diretora da escola elogiou\" → Sujeito simples (núcleo: \"diretora\") | \"Visitamos as bancadas\" → Sujeito oculto (\"nós\")."
+              },
+              {
+                "titulo": "Ordem Direta vs. Ordem Invertida",
+                "regra": "Nem sempre o sujeito aparece antes do verbo. Na ordem invertida, o verbo vem primeiro, mas continua concordando normalmente com o sujeito que aparece depois.",
+                "exemplo": "\"Chegaram cedo os alunos\" = \"Os alunos chegaram cedo\" (sujeito no plural → verbo no plural)."
+              },
+              {
+                "titulo": "Concordância Verbal Essencial",
+                "regra": "O verbo sempre concorda em número (singular/plural) e pessoa com o seu sujeito. Atenção: o verbo \"fazer\" indicando tempo decorrido é impessoal e fica sempre no singular.",
+                "exemplo": "\"Faltaram dois minutos\" (sujeito: dois minutos) | \"Faz três anos que estudo aqui\" (tempo decorrido → singular)."
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "A feira de ciências da escola",
+            "paragrafos": [
+              "Na última sexta-feira, alunos e professores prepararam o pátio para a feira anual de ciências. Logo na entrada, chamavam atenção os protótipos de energia solar construídos pelas turmas do sétimo ano.",
+              "Durante a manhã inteira, visitamos todas as bancadas e testamos experimentos sobre reciclagem e eletricidade. A diretora da escola elogiou o empenho dos grupos e anunciou que novos projetos começarão no próximo semestre."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Na oração \"A diretora da escola elogiou o empenho dos grupos\", qual alternativa identifica corretamente o sujeito e o seu núcleo?",
+              "alternativas": {
+                "A": "Sujeito: \"o empenho dos grupos\" | Núcleo: \"empenho\".",
+                "B": "Sujeito: \"A diretora da escola\" | Núcleo: \"diretora\".",
+                "C": "Sujeito: \"da escola\" | Núcleo: \"escola\".",
+                "D": "Sujeito: \"elogiou o empenho\" | Núcleo: \"elogiou\"."
+              },
+              "correta": "B",
+              "explicacao": "Perguntando ao verbo \"Quem elogiou o empenho dos grupos?\", encontramos o sujeito \"A diretora da escola\", cuja palavra principal (núcleo) é o substantivo \"diretora\"."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Na frase \"alunos e professores prepararam o pátio para a feira anual de ciências\", o sujeito é classificado como composto porque:",
+              "alternativas": {
+                "A": "aparece posicionado depois do verbo na frase.",
+                "B": "não está escrito explicitamente, sendo descoberto só pelo verbo.",
+                "C": "possui dois núcleos ligados à mesma ação verbal (\"alunos\" e \"professores\").",
+                "D": "o verbo está conjugado no tempo futuro do indicativo."
+              },
+              "correta": "C",
+              "explicacao": "O sujeito é composto quando apresenta dois ou mais núcleos — nesse caso, \"alunos\" e \"professores\" praticam juntos a ação de preparar o pátio."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Observe o trecho \"Durante a manhã inteira, visitamos todas as bancadas\". O sujeito do verbo \"visitamos\" classifica-se como:",
+              "alternativas": {
+                "A": "sujeito simples (expresso na palavra \"manhã\").",
+                "B": "sujeito composto (\"bancadas\" e \"experimentos\").",
+                "C": "sujeito inexistente.",
+                "D": "sujeito oculto ou desinencial (\"nós\", indicado pela terminação do verbo)."
+              },
+              "correta": "D",
+              "explicacao": "O pronome \"nós\" não está escrito na frase, mas a terminação \"-mos\" do verbo \"visitamos\" identifica exatamente quem praticou a ação, caracterizando o sujeito oculto (desinencial)."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Releia a frase: \"Logo na entrada, chamavam atenção os protótipos de energia solar\". Por que o verbo \"chamavam\" está no plural?",
+              "alternativas": {
+                "A": "Porque concorda com o sujeito \"os protótipos de energia solar\", que está no plural e aparece depois do verbo.",
+                "B": "Porque concorda com a expressão \"Logo na entrada\".",
+                "C": "Porque concorda com a palavra \"atenção\", que está no plural.",
+                "D": "Porque todo verbo colocado após uma vírgula deve ir para o plural."
+              },
+              "correta": "A",
+              "explicacao": "A frase está em ordem invertida. Colocando na ordem direta, temos: \"Os protótipos de energia solar chamavam atenção logo na entrada\" — sujeito plural exige verbo no plural."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Assinale a alternativa em que a concordância verbal está inteiramente correta segundo a norma-padrão da língua portuguesa:",
+              "alternativas": {
+                "A": "Faltou dois equipamentos para montar a bancada de física.",
+                "B": "Os experimentos de reciclagem surpreendeu os visitantes da feira.",
+                "C": "Chegaram cedo ao pátio os alunos e os monitores do projeto.",
+                "D": "Fazem três anos que a escola realiza a feira de ciências."
+              },
+              "correta": "C",
+              "explicacao": "Em C, o verbo \"Chegaram\" concorda corretamente no plural com o sujeito composto \"os alunos e os monitores do projeto\". Os erros das demais são: \"Faltaram dois equipamentos\" (A), \"surpreenderam\" (B) e \"Faz três anos\" (D, verbo impessoal no singular)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

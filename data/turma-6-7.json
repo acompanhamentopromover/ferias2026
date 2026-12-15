@@ -1,0 +1,435 @@
+{
+  "turma": "6º para o 7º Ano",
+  "turma_id": "6-7",
+  "semanas": [
+    {
+      "semana": "Semana 1",
+      "atividades": [
+        {
+          "id": "6-7_14-12",
+          "turma": "6º para o 7º Ano",
+          "semana": "Semana 1",
+          "data": "14/12",
+          "disciplina": "Matemática",
+          "titulo": "Frações, Decimais e Equivalências",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Fração e número decimal são duas formas de escrever o mesmo valor. Saber transitar entre eles evita metade dos erros em provas.",
+            "topicos": [
+              {
+                "titulo": "Fração para Decimal e Decimal para Fração",
+                "regra": "Para transformar fração em decimal, divida o numerador (de cima) pelo denominador (de baixo). Para transformar decimal em fração, escreva o número sem vírgula em cima, coloque 1 seguido de tantos zeros quantas forem as casas decimais embaixo e simplifique até ficar irredutível.",
+                "exemplo": "$\\frac{3}{4} = 3 \\div 4 = 0,75$ | $0,4 = \\frac{4}{10} = \\frac{2}{5}$"
+              },
+              {
+                "titulo": "Equivalências Campeãs e Comparação de Decimais",
+                "regra": "Guarde de cabeça: $\\frac{1}{2} = 0,5$, $\\frac{1}{4} = 0,25$, $\\frac{3}{4} = 0,75$, $\\frac{1}{5} = 0,2$ e $\\frac{1}{10} = 0,1$. Para comparar decimais sem errar, iguale a quantidade de casas decimais completando com zeros à direita.",
+                "exemplo": "Comparando $0,7$ e $0,68$: igualamos para $0,70$ e $0,68$, logo $0,70 > 0,68$."
+              },
+              {
+                "titulo": "Fração de uma Quantidade (\"DE\" vira multiplicação)",
+                "regra": "Divida o total pelo denominador (parte de baixo) e multiplique o resultado pelo numerador (parte de cima).",
+                "exemplo": "$\\frac{2}{5}$ de $30 = (30 \\div 5) \\times 2 = 6 \\times 2 = 12$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Qual fração irredutível corresponde ao número decimal $0,65$?",
+              "alternativas": { "A": "$\\frac{6}{5}$", "B": "$\\frac{13}{20}$", "C": "$\\frac{13}{100}$", "D": "$\\frac{65}{10}$" },
+              "correta": "B",
+              "explicacao": "Como $0,65$ tem duas casas decimais, escrevemos $\\frac{65}{100}$. Dividindo o numerador e o denominador por $5$, obtemos $\\frac{13}{20}$, que já é irredutível."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Quatro estudantes registraram os seguintes tempos em uma prova curta de corrida: Ana ($12,4$ s), Bruno ($12,38$ s), Carla ($12,095$ s) e Diego ($12,405$ s). Sabendo que vence quem fizer o menor tempo, quem ficou em 1º e em 2º lugar, respectivamente?",
+              "alternativas": { "A": "Ana e Bruno.", "B": "Bruno e Ana.", "C": "Carla e Bruno.", "D": "Carla e Diego." },
+              "correta": "C",
+              "explicacao": "Igualando todos os tempos a 3 casas decimais: Carla ($12,095$), Bruno ($12,380$), Ana ($12,400$) e Diego ($12,405$). Do menor para o maior, o 1º lugar é de Carla e o 2º lugar é de Bruno."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Para uma receita, Lucas precisa escolher o pacote com a maior quantidade de farinha entre quatro opções disponíveis: $\\frac{3}{5}$ kg, $0,58$ kg, $0,72$ kg e $\\frac{3}{4}$ kg. Qual pacote ele deve escolher?",
+              "alternativas": { "A": "$\\frac{3}{5}$ kg.", "B": "$0,58$ kg.", "C": "$0,72$ kg.", "D": "$\\frac{3}{4}$ kg." },
+              "correta": "D",
+              "explicacao": "Convertendo as frações para decimais: $\\frac{3}{5} = 0,60$ kg e $\\frac{3}{4} = 0,75$ kg. Comparando $0,58 < 0,60 < 0,72 < 0,75$, o maior valor é $\\frac{3}{4}$ kg."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Uma caixa contém $72$ canetas. Sabe-se que $\\frac{5}{8}$ delas são azuis e o restante são pretas. Quantas canetas pretas há nessa caixa?",
+              "alternativas": { "A": "$27$ canetas.", "B": "$36$ canetas.", "C": "$45$ canetas.", "D": "$54$ canetas." },
+              "correta": "A",
+              "explicacao": "As canetas azuis correspondem a $\\frac{5}{8}$ de $72$: $(72 \\div 8) \\times 5 = 9 \\times 5 = 45$ canetas azuis. Logo, as canetas pretas são $72 - 45 = 27$ (ou diretamente $\\frac{3}{8}$ de $72 = 27$)."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Júlia tinha R$ 160,00 guardados. Ela gastou $\\frac{3}{10}$ desse valor em um caderno e depois usou $\\frac{1}{4}$ do valor inicial para comprar um ingresso de cinema. Com quantos reais Júlia ainda ficou?",
+              "alternativas": { "A": "R$ 68,00.", "B": "R$ 72,00.", "C": "R$ 88,00.", "D": "R$ 112,00." },
+              "correta": "B",
+              "explicacao": "Caderno: $\\frac{3}{10}$ de $160 = (160 \\div 10) \\times 3 = 48$ reais. Cinema: $\\frac{1}{4}$ de $160 = 160 \\div 4 = 40$ reais. Total gasto: $48 + 40 = 88$ reais. Sobrou: $160 - 88 =$ R$ 72,00."
+            }
+          ]
+        },
+        {
+          "id": "6-7_15-12",
+          "turma": "6º para o 7º Ano",
+          "semana": "Semana 1",
+          "data": "15/12",
+          "disciplina": "Português",
+          "titulo": "Leitura, Ideia Principal e Inferência",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Ler bem não é apenas achar palavras iguais às da pergunta — é entender o que o texto diz diretamente e o que ele deixa subentendido pelas pistas.",
+            "topicos": [
+              {
+                "titulo": "Informação Explícita vs. Inferência",
+                "regra": "Informação explícita está escrita claramente no texto. Inferência é uma conclusão lógica que tiramos juntando as pistas do texto, sem inventar fatos fora dele.",
+                "exemplo": "Se o texto diz \"Marina abriu o guarda-chuva antes de atravessar a rua\", inferimos que estava chovendo (ou fazendo sol muito forte), dependendo do contexto."
+              },
+              {
+                "titulo": "Ideia Principal",
+                "regra": "É o assunto central que resume o texto inteiro. Desconfie de alternativas que focam só em um detalhe pequeno ou que contradizem o final do texto.",
+                "exemplo": "Em uma notícia sobre um projeto escolar de horta, a ideia principal é o impacto do projeto, não a cor do regador usado pelos alunos."
+              },
+              {
+                "titulo": "Sentido das Palavras pelo Contexto",
+                "regra": "Antes de chutar o significado de uma palavra desconhecida, releia a frase inteira e teste trocar a palavra pelas alternativas para ver qual mantém o mesmo sentido.",
+                "exemplo": "Em \"o atleta manteve o ritmo constante\", \"constante\" significa \"regular / contínuo\"."
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "A bicicleta que virou biblioteca",
+            "paragrafos": [
+              "Todos os sábados, antes das oito da manhã, o aposentado Seu Milton estaciona sua bicicleta adaptada na praça do bairro. No lugar do bagageiro comum, ele instalou uma estante de madeira pintada de azul com quase sessenta livros infantis e juvenis. Não há cadastro nem multa por atraso: qualquer morador pode pegar uma obra emprestada, desde que prometa devolvê-la para que outro vizinho também leia.",
+              "No começo, alguns moradores duvidaram que os livros voltassem. Seis meses depois, porém, a estante ficou pequena demais — não porque os volumes sumiram, mas porque as próprias famílias passaram a doar exemplares que ficavam parados em casa."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "De acordo com o texto, qual é a única condição pedida por Seu Milton para emprestar um livro?",
+              "alternativas": {
+                "A": "Fazer um cadastro prévio com documento na praça.",
+                "B": "Pagar uma pequena taxa todos os sábados.",
+                "C": "Prometer devolver o livro para que outro vizinho também possa ler.",
+                "D": "Doar um livro usado no momento da retirada."
+              },
+              "correta": "C",
+              "explicacao": "A informação está explícita no final do 1º parágrafo: não há cadastro nem multa, basta prometer devolver a obra para que outro vizinho também leia."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Qual alternativa apresenta corretamente a ideia principal do texto?",
+              "alternativas": {
+                "A": "Os moradores do bairro não gostavam de ler antes da reforma da praça.",
+                "B": "Uma iniciativa simples de empréstimo gratuito de livros gerou confiança e participação na comunidade.",
+                "C": "Seu Milton precisou encerrar o projeto após seis meses por falta de espaço na bicicleta.",
+                "D": "A prefeitura instalou uma biblioteca comunitária para substituir o trabalho de Seu Milton."
+              },
+              "correta": "B",
+              "explicacao": "O texto mostra como o projeto simples da bicicleta-biblioteca superou a desconfiança inicial e cresceu com o apoio e as doações dos próprios moradores."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "No trecho \"a estante ficou pequena demais — não porque os volumes sumiram, mas porque as próprias famílias passaram a doar exemplares\", pode-se concluir (inferir) que:",
+              "alternativas": {
+                "A": "a desconfiança inicial de alguns moradores não se confirmou na prática.",
+                "B": "os livros doados eram grandes demais para caber no bagageiro azul.",
+                "C": "Seu Milton parou de emprestar livros e passou apenas a colecioná-los.",
+                "D": "poucos moradores participaram do projeto durante os seis primeiros meses."
+              },
+              "correta": "A",
+              "explicacao": "No início, alguns moradores achavam que os livros não voltariam. O fato de o acervo ter crescido com doações mostra que essa previsão pessimista não se confirmou."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Na última frase do texto, a palavra \"exemplares\" pode ser substituída, sem prejuízo de sentido, por:",
+              "alternativas": { "A": "exemplos.", "B": "estantes.", "C": "livros.", "D": "moradores." },
+              "correta": "C",
+              "explicacao": "No contexto da frase, \"exemplares\" retoma \"livros\" e \"volumes\" já mencionados antes, evitando repetição de palavras."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Ao destacar que \"não há cadastro nem multa por atraso\", o texto reforça que o funcionamento do projeto se apoia principalmente:",
+              "alternativas": {
+                "A": "na fiscalização rigorosa feita pelos vizinhos na praça.",
+                "B": "na confiança mútua e na responsabilidade coletiva dos leitores.",
+                "C": "na falta de controle de Seu Milton sobre o estado dos livros.",
+                "D": "na obrigação de devolver o livro no mesmo sábado de manhã."
+              },
+              "correta": "B",
+              "explicacao": "Dispensar cadastro e multa e pedir apenas a promessa de devolução para o próximo vizinho evidencia um pacto baseado na confiança e na responsabilidade comunitária."
+            }
+          ]
+        },
+        {
+          "id": "6-7_16-12",
+          "turma": "6º para o 7º Ano",
+          "semana": "Semana 1",
+          "data": "16/12",
+          "disciplina": "Matemática",
+          "titulo": "Operações com Frações, Expressões e Decimais",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Em expressões, respeite a hierarquia (primeiro multiplicação/divisão, depois soma/subtração). Em decimais, vírgula só precisa ficar embaixo de vírgula na soma e na subtração!",
+            "topicos": [
+              {
+                "titulo": "Expressões Numéricas e Soma/Subtração de Frações",
+                "regra": "Em expressões, resolva primeiro parênteses, depois $\\times$ e $\\div$ (na ordem em que aparecem) e por último $+$ e $-$. Em frações com denominadores diferentes, encontre o MMC antes de somar ou subtrair os numeradores.",
+                "exemplo": "$\\frac{1}{3} + \\frac{1}{4}$: $\\text{MMC}(3,4) = 12 \\Rightarrow \\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$."
+              },
+              {
+                "titulo": "Adição e Subtração de Decimais",
+                "regra": "Alinhe vírgula embaixo de vírgula e complete as casas vazias com zero ($0$) antes de calcular.",
+                "exemplo": "$10 - 3,45 = 10,00 - 3,45 = 6,55$."
+              },
+              {
+                "titulo": "Multiplicação e Divisão de Decimais",
+                "regra": "Na multiplicação, faça a conta ignorando as vírgulas e no resultado conte o total de casas decimais dos dois fatores. Na divisão, iguale a quantidade de casas decimais dos dois números, corte as vírgulas e divida normalmente.",
+                "exemplo": "$2,5 \\times 1,2 \\Rightarrow 25 \\times 12 = 300$, com 2 casas decimais $= 3,00 = 3$. | $4,8 \\div 0,12 = 4,80 \\div 0,12 = 480 \\div 12 = 40$."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Calcule o valor da expressão numérica: $48 - 6 \\times 5 + 24 \\div 4$.",
+              "alternativas": { "A": "$12$.", "B": "$24$.", "C": "$36$.", "D": "$58,5$." },
+              "correta": "B",
+              "explicacao": "Primeiro resolvemos a multiplicação e a divisão: $6 \\times 5 = 30$ e $24 \\div 4 = 6$. Depois operamos da esquerda para a direita: $48 - 30 + 6 = 18 + 6 = 24$."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Qual é o resultado da subtração de frações $\\frac{5}{6} - \\frac{1}{4}$ na forma irredutível?",
+              "alternativas": { "A": "$\\frac{4}{2}$.", "B": "$\\frac{2}{5}$.", "C": "$\\frac{7}{12}$.", "D": "$\\frac{13}{12}$." },
+              "correta": "C",
+              "explicacao": "O MMC entre $6$ e $4$ é $12$. Convertendo para o mesmo denominador: $\\frac{5}{6} = \\frac{10}{12}$ e $\\frac{1}{4} = \\frac{3}{12}$. Subtraindo: $\\frac{10}{12} - \\frac{3}{12} = \\frac{7}{12}$."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Em uma papelaria, Rafael comprou um estojo por R$ 18,75, dois marcadores de texto de R$ 4,60 cada um e uma borracha por R$ 2,35. Ele pagou com uma cédula de R$ 50,00. Quanto recebeu de troco?",
+              "alternativas": { "A": "R$ 19,70.", "B": "R$ 20,70.", "C": "R$ 24,30.", "D": "R$ 30,30." },
+              "correta": "A",
+              "explicacao": "Os dois marcadores custam $2 \\times 4,60 = 9,20$. Total da compra: $18,75 + 9,20 + 2,35 = 30,30$. Troco: $50,00 - 30,30 =$ R$ 19,70."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Uma torneira mal fechada desperdiça $1,8$ litro de água por hora. Quantos litros serão desperdiçados se ela ficar pingando por $3,5$ horas?",
+              "alternativas": { "A": "$5,3$ litros.", "B": "$6,05$ litros.", "C": "$6,3$ litros.", "D": "$63$ litros." },
+              "correta": "C",
+              "explicacao": "Multiplicamos $18 \\times 35 = 630$. Como temos 1 casa decimal em $1,8$ e 1 casa decimal em $3,5$ (total de 2 casas), deslocamos a vírgula duas posições para a esquerda: $6,30 = 6,3$ litros."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Um rolo de barbante tem $6,3$ metros de comprimento e será cortado em pedaços iguais de $0,45$ metro cada um para um trabalho escolar. Quantos pedaços serão obtidos?",
+              "alternativas": { "A": "$12$ pedaços.", "B": "$14$ pedaços.", "C": "$15$ pedaços.", "D": "$140$ pedaços." },
+              "correta": "B",
+              "explicacao": "Igualamos as casas decimais de $6,3 \\div 0,45$: fica $6,30 \\div 0,45$. Cortando as vírgulas, calculamos $630 \\div 45 = 14$ pedaços."
+            }
+          ]
+        },
+        {
+          "id": "6-7_17-12",
+          "turma": "6º para o 7º Ano",
+          "semana": "Semana 1",
+          "data": "17/12",
+          "disciplina": "Ciências",
+          "titulo": "Misturas, Separação e Transformações",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Olhe para o resultado final: se você vê apenas um aspecto uniforme, a mistura é homogênea; se surgiu uma substância nova (como cinzas ou ferrugem), a transformação é química.",
+            "topicos": [
+              {
+                "titulo": "Misturas Homogêneas vs. Heterogêneas",
+                "regra": "Mistura homogênea apresenta apenas 1 fase visível (aspecto uniforme). Mistura heterogênea apresenta 2 ou mais fases visíveis (é possível distinguir componentes diferentes).",
+                "exemplo": "Água + sal totalmente dissolvido = homogênea. Água + óleo = heterogênea (duas camadas visíveis)."
+              },
+              {
+                "titulo": "Principais Métodos de Separação",
+                "regra": "Filtração separa sólido não dissolvido de líquido (com filtro). Decantação espera o sólido mais denso afundar. Imantação usa ímã para atrair metais magnéticos (como ferro). Evaporação separa sólido dissolvido evaporando o líquido.",
+                "exemplo": "Coar café = filtração. Obter sal da água do mar = evaporação."
+              },
+              {
+                "titulo": "Transformação Física vs. Química",
+                "regra": "Na transformação física, a substância muda de forma ou estado físico, mas continua sendo a mesma substância. Na transformação química, ocorrem reações que formam novas substâncias (sinais comuns: mudança de cor, liberação de gás, cheiro novo ou queima).",
+                "exemplo": "Gelo derretendo = física (continua sendo água). Papel queimando = química (vira cinzas e gases)."
+              }
+            ]
+          },
+          "texto_apoio": null,
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Qual das opções abaixo representa uma mistura homogênea (com apenas uma fase visível)?",
+              "alternativas": {
+                "A": "Água e óleo de cozinha.",
+                "B": "Areia fina misturada com água.",
+                "C": "Água filtrada com açúcar totalmente dissolvido.",
+                "D": "Salada de frutas com banana, maçã e mamão."
+              },
+              "correta": "C",
+              "explicacao": "Quando o açúcar se dissolve totalmente na água, forma uma solução de aspecto uniforme (apenas uma fase visível), caracterizando uma mistura homogênea."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "Ao preparar café coado em casa, a água quente atravessa o pó de café retido no filtro de papel, deixando passar apenas o líquido para a garrafa. Esse processo utiliza o método de separação chamado:",
+              "alternativas": { "A": "decantação.", "B": "filtração.", "C": "destilação simples.", "D": "imantação." },
+              "correta": "B",
+              "explicacao": "A filtração usa um material poroso (o filtro de papel) para reter as partículas sólidas (pó de café) e deixar passar a parte líquida."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Um estudante misturou sem querer limalha de ferro (pó metálico atraído por ímã), areia e água em um recipiente. Qual é a sequência mais eficiente para separar primeiro o ferro e depois a areia da água?",
+              "alternativas": {
+                "A": "Catação seguida de evaporação.",
+                "B": "Peneiração seguida de decantação.",
+                "C": "Separação magnética (imantação) seguida de filtração.",
+                "D": "Destilação seguida de peneiração."
+              },
+              "correta": "C",
+              "explicacao": "Primeiro, aproxima-se um ímã (imantação/separação magnética) para retirar apenas o ferro; depois, usa-se a filtração para reter a areia no filtro e separar a água."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Analise os fenômenos do cotidiano abaixo:\nI. Gelo derretendo dentro de um copo.\nII. Um prego de ferro enferrujando na chuva.\nIII. Uma folha de papel sendo rasgada em pedaços menores.\nIV. Madeira queimando em uma fogueira e virando cinzas.\nQuais deles representam transformações químicas?",
+              "alternativas": { "A": "Apenas I e III.", "B": "Apenas II e IV.", "C": "Apenas I, II e IV.", "D": "Apenas II, III e IV." },
+              "correta": "B",
+              "explicacao": "Em I (mudança de estado) e III (rasgar papel), não surgem novas substâncias — são transformações físicas. Já a ferrugem (II) e a combustão da madeira (IV) produzem novas substâncias, sendo transformações químicas."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Nas salinas litorâneas do Nordeste brasileiro, a água do mar é represada em tanques rasos sob sol forte e vento para a obtenção de sal de cozinha. Nesse processo, o método de separação principal é a evaporação, na qual:",
+              "alternativas": {
+                "A": "o sal evapora e a água pura permanece no fundo do tanque.",
+                "B": "ocorre uma transformação química que transforma a água em sal sólido.",
+                "C": "o vento separa o sal por filtração antes de a água aquecer.",
+                "D": "a água passa do estado líquido para o gasoso, deixando o sal sólido acumulado no tanque."
+              },
+              "correta": "D",
+              "explicacao": "A evaporação é um método físico de separação: com o calor do sol e o vento, a água líquida passa para vapor (estado gasoso) e o sal dissolvido permanece cristalizado no fundo do tanque."
+            }
+          ]
+        },
+        {
+          "id": "6-7_18-12",
+          "turma": "6º para o 7º Ano",
+          "semana": "Semana 1",
+          "data": "18/12",
+          "disciplina": "Português",
+          "titulo": "Pontuação, Coesão e Verbos no Texto",
+          "tempo_estimado_min": 20,
+          "teoria": {
+            "dica_de_ouro": "Conectivos (como \"mas\", \"porque\", \"embora\") são as placas de trânsito da frase — trocar um conectivo muda completamente a lógica do que está escrito.",
+            "topicos": [
+              {
+                "titulo": "Coesão e Conectivos",
+                "regra": "Conectivos ligam ideias mostrando a relação entre elas: oposição (\"mas\", \"porém\"), causa (\"porque\", \"como\" no início da frase), concessão (\"embora\", \"ainda que\") e conclusão (\"portanto\", \"logo\").",
+                "exemplo": "\"Estava chovendo, mas fomos ao treino\" (oposição) é diferente de \"Estava chovendo, portanto adiamos o treino\" (conclusão)."
+              },
+              {
+                "titulo": "Vírgula na Enumeração e Pontuação Expressiva",
+                "regra": "Usamos vírgula para separar itens ou ações seguidas em uma lista (enumeração). Ponto de exclamação (!) marca emoção, surpresa ou entusiasmo; aspas (\" \") ou travessão indicam a fala direta de um personagem.",
+                "exemplo": "\"Ele abriu a mochila, pegou o caderno e começou a estudar.\""
+              },
+              {
+                "titulo": "Passado Pontual vs. Passado em Andamento",
+                "regra": "Verbos no pretérito perfeito (ex.: \"chegou\", \"percebeu\") indicam ação concluída de uma vez. Verbos no pretérito imperfeito (ex.: \"organizava\", \"chovia\") indicam ação contínua, habitual ou que estava acontecendo quando outra ocorreu.",
+                "exemplo": "\"Enquanto o professor explicava (em andamento), o sinal tocou (pontual).\""
+              }
+            ]
+          },
+          "texto_apoio": {
+            "titulo": "O treino de sábado",
+            "paragrafos": [
+              "O despertador tocou às seis da manhã, mas Lucas ainda estava com sono. Mesmo assim, ele levantou rapidamente, calçou o tênis e foi até a cozinha preparar o lanche. Como o campeonato escolar começava na semana seguinte, toda a equipe combinou de treinar mais cedo na quadra.",
+              "Chegando lá, Lucas percebeu que o treinador já organizava os cones. \"Pessoal, hoje vamos praticar passes rápidos e defesa!\", anunciou o técnico com entusiasmo. Embora o calor aumentasse ao longo da manhã, os jogadores mantiveram o foco até o apito final."
+            ],
+            "fonte": "Texto autoral para fins didáticos."
+          },
+          "questoes": [
+            {
+              "numero": 1,
+              "nivel": "Fácil",
+              "enunciado": "Na primeira frase do texto (\"O despertador tocou às seis da manhã, mas Lucas ainda estava com sono\"), a palavra \"mas\" estabelece uma relação de:",
+              "alternativas": { "A": "oposição (contraste).", "B": "causa (motivo).", "C": "conclusão.", "D": "explicação." },
+              "correta": "A",
+              "explicacao": "A conjunção \"mas\" contrapõe o fato de já ser hora de acordar ao fato de Lucas continuar com sono, indicando oposição/contraste."
+            },
+            {
+              "numero": 2,
+              "nivel": "Médio",
+              "enunciado": "No trecho \"Como o campeonato escolar começava na semana seguinte, toda a equipe combinou de treinar mais cedo na quadra\", a palavra \"Como\" introduz uma ideia de:",
+              "alternativas": {
+                "A": "comparação entre dois campeonatos.",
+                "B": "causa (motivo) de a equipe treinar mais cedo.",
+                "C": "oposição ao combinado pela equipe.",
+                "D": "consequência inesperada."
+              },
+              "correta": "B",
+              "explicacao": "Nesse início de frase, \"Como\" equivale a \"Porque / Já que\", explicando o motivo pelo qual a equipe decidiu treinar mais cedo."
+            },
+            {
+              "numero": 3,
+              "nivel": "Médio",
+              "enunciado": "Por que a vírgula foi usada em \"ele levantou rapidamente, calçou o tênis e foi até a cozinha\"?",
+              "alternativas": {
+                "A": "Para destacar uma fala direta de Lucas.",
+                "B": "Para separar uma explicação sobre o despertador.",
+                "C": "Para separar ações consecutivas em uma sequência (enumeração).",
+                "D": "Para indicar uma dúvida do narrador."
+              },
+              "correta": "C",
+              "explicacao": "A frase lista três ações seguidas feitas por Lucas (levantou, calçou e foi), e a vírgula separa os dois primeiros elementos dessa enumeração."
+            },
+            {
+              "numero": 4,
+              "nivel": "Médio",
+              "enunciado": "Observe os verbos destacados no trecho: \"Lucas PERCEBEU que o treinador já ORGANIZAVA os cones.\" Qual é a diferença de sentido entre eles?",
+              "alternativas": {
+                "A": "\"Percebeu\" indica uma ação pontual concluída no passado; \"organizava\" indica uma ação que já estava em andamento naquele momento.",
+                "B": "Ambos indicam ações que ainda vão acontecer no futuro.",
+                "C": "\"Percebeu\" está no tempo presente e \"organizava\" está no passado.",
+                "D": "Os dois verbos expressam ordens dadas pelo treinador."
+              },
+              "correta": "A",
+              "explicacao": "\"Percebeu\" (pretérito perfeito) marca o momento exato em que Lucas notou a cena; \"organizava\" (pretérito imperfeito) mostra que o treinador já estava realizando aquela atividade quando Lucas chegou."
+            },
+            {
+              "numero": 5,
+              "nivel": "Desafiador",
+              "enunciado": "Na última frase (\"Embora o calor aumentasse ao longo da manhã, os jogadores mantiveram o foco até o apito final\"), qual expressão pode substituir \"Embora\" mantendo o mesmo sentido de concessão e a correção da frase?",
+              "alternativas": { "A": "Porque.", "B": "Portanto.", "C": "Ainda que.", "D": "Assim que." },
+              "correta": "C",
+              "explicacao": "\"Embora\" e \"Ainda que\" são conectivos concessivos que indicam um obstáculo que não impediu a ação principal e combinam com o verbo no subjuntivo (\"aumentasse\")."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
