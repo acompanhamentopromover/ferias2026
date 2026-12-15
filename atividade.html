@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF5EA">
+  <title>Atividade do Dia | Mentoria Educacional Promover</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+
+  <!-- KaTeX (formatação matemática) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="atividade">
+  <!-- Barra fixa de progresso -->
+  <header class="sbar" id="sbar">
+    <div class="sbar-inner">
+      <a class="sbar-back" href="index.html" data-back>← Voltar</a>
+      <span class="sbar-ctx" id="sbCtx"></span>
+      <span class="sbar-count" id="sbCount" aria-live="polite"></span>
+    </div>
+    <div class="sbar-line" aria-hidden="true"><span id="sbFill"></span></div>
+  </header>
+
+  <div class="paper paper--atividade">
+    <div id="loading" class="loading">
+      <span class="loader" aria-hidden="true"></span>
+      <p>Carregando a atividade do dia…</p>
+    </div>
+
+    <article id="atividade" class="atividade" hidden>
+      <header class="at-head" id="atHead"></header>
+
+      <section class="bloco" id="blocoTeoria">
+        <div class="bloco-label">
+          <span class="bloco-n">1</span>
+          <div class="bloco-txt"><h2>Revisão Rápida</h2><p>Teoria de ~5 minutos</p></div>
+          <button type="button" class="toggle" id="toggleTeoria" aria-expanded="true" aria-controls="teoriaCorpo">Recolher teoria</button>
+        </div>
+        <div class="colapso is-open" id="teoriaCorpo">
+          <div class="colapso-inner">
+            <div id="dica"></div>
+            <div class="topicos" id="topicos"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco" id="blocoTexto" hidden>
+        <div class="bloco-label">
+          <span class="bloco-n">2</span>
+          <div class="bloco-txt"><h2>Texto de Apoio</h2><p>Leia com atenção antes das questões</p></div>
+        </div>
+        <div class="leitura" id="leitura"></div>
+      </section>
+
+      <section class="bloco" id="blocoQuestoes">
+        <div class="bloco-label">
+          <span class="bloco-n" id="nQuestoes">3</span>
+          <div class="bloco-txt"><h2>Atividade Prática</h2><p id="qSub">Questões interativas</p></div>
+        </div>
+        <nav class="q-dots" id="qDots" aria-label="Ir para a questão"></nav>
+        <div id="questoes"></div>
+      </section>
+
+      <section class="resultado" id="resultado" hidden aria-live="polite"></section>
+    </article>
+
+    <div id="erro" class="erro" hidden></div>
+  </div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
